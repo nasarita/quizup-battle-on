@@ -1,0 +1,502 @@
+[
+{
+"q": "Dewa tertinggi dalam mitologi Yunani yang bersenjatakan petir dan merupakan raja para dewa Olimpus adalah?",
+"a": "Zeus",
+"wrong": ["Poseidon", "Hades", "Apollo"]
+},
+{
+"q": "Penguasa dunia bawah (underworld) dalam mitologi Yunani yang merupakan saudara Zeus adalah?",
+"a": "Hades",
+"wrong": ["Ares", "Hermes", "Hephaestus"]
+},
+{
+"q": "Dewi kecantikan, cinta, dan hasrat dalam mitologi Yunani adalah?",
+"a": "Aphrodite",
+"wrong": ["Athena", "Hera", "Artemis"]
+},
+{
+"q": "Dewa perang Yunani yang melambangkan kebrutalan dan pertumpahan darah adalah?",
+"a": "Ares",
+"wrong": ["Apollo", "Hephaestus", "Dionysus"]
+},
+{
+"q": "Siapakah dewi kebijaksanaan, kerajinan, dan strategi perang yang lahir dari kepala Zeus?",
+"a": "Athena",
+"wrong": ["Demeter", "Persephone", "Hestia"]
+},
+{
+"q": "Dewa laut, gempa bumi, dan kuda yang identik dengan senjata trisula adalah?",
+"a": "Poseidon",
+"wrong": ["Zeus", "Triton", "Oceanus"]
+},
+{
+"q": "Istri Zeus yang juga merupakan dewi pernikahan dan kelahiran adalah?",
+"a": "Hera",
+"wrong": ["Rhea", "Gaia", "Leto"]
+},
+{
+"q": "Dewa pembawa pesan yang memiliki sandal dan helm bersayap adalah?",
+"a": "Hermes",
+"wrong": ["Apollo", "Ares", "Hephaestus"]
+},
+{
+"q": "Dewa matahari, musik, penyembuhan, dan nubuat yang bersenjatakan busur emas adalah?",
+"a": "Apollo",
+"wrong": ["Helios", "Hermes", "Dionysus"]
+},
+{
+"q": "Dewi perburuan, alam liar, dan bulan, sekaligus saudari kembar Apollo adalah?",
+"a": "Artemis",
+"wrong": ["Athena", "Aphrodite", "Hecate"]
+},
+{
+"q": "Dewa pandai besi dan api yang membuat senjata bagi para dewa Olimpus adalah?",
+"a": "Hephaestus",
+"wrong": ["Ares", "Apollo", "Hermes"]
+},
+{
+"q": "Dewi pertanian dan kesuburan bumi yang merupakan ibu dari Persephone adalah?",
+"a": "Demeter",
+"wrong": ["Hera", "Hestia", "Gaia"]
+},
+{
+"q": "Dewi perapian dan rumah tangga yang menyerahkan tahtanya di Olimpus untuk Dionysus adalah?",
+"a": "Hestia",
+"wrong": ["Demeter", "Hera", "Hebe"]
+},
+{
+"q": "Dewa anggur, pesta, dan teater dalam mitologi Yunani adalah?",
+"a": "Dionysus",
+"wrong": ["Apollo", "Hermes", "Pan"]
+},
+{
+"q": "Pemimpin para Titan yang menggulingkan ayahnya (Uranus) dan memakan anak-anaknya adalah?",
+"a": "Cronus",
+"wrong": ["Atlas", "Prometheus", "Oceanus"]
+},
+{
+"q": "Titan wanita yang merupakan istri Cronus dan ibu dari dewa-dewi utama Olimpus adalah?",
+"a": "Rhea",
+"wrong": ["Gaia", "Tethys", "Themis"]
+},
+{
+"q": "Entitas primordial yang melambangkan Bumi dan merupakan ibu dari para Titan adalah?",
+"a": "Gaia",
+"wrong": ["Nyx", "Hemera", "Thalassa"]
+},
+{
+"q": "Entitas primordial yang melambangkan langit dan merupakan suami Gaia adalah?",
+"a": "Uranus",
+"wrong": ["Erebus", "Tartarus", "Pontus"]
+},
+{
+"q": "Titan yang dihukum oleh Zeus untuk memikul langit di pundaknya adalah?",
+"a": "Atlas",
+"wrong": ["Prometheus", "Epimetheus", "Cronus"]
+},
+{
+"q": "Titan yang mencuri api dari Gunung Olimpus untuk diberikan kepada umat manusia adalah?",
+"a": "Prometheus",
+"wrong": ["Epimetheus", "Atlas", "Helios"]
+},
+{
+"q": "Saudara Prometheus yang menerima Pandora sebagai istrinya tanpa curiga adalah?",
+"a": "Epimetheus",
+"wrong": ["Atlas", "Menoetius", "Cronus"]
+},
+{
+"q": "Titan matahari (sebelum Apollo) yang mengendarai kereta kuda melintasi langit setiap hari adalah?",
+"a": "Helios",
+"wrong": ["Hyperion", "Apollo", "Phaethon"]
+},
+{
+"q": "Wanita fana pertama di bumi yang membuka wadah berisi segala penderitaan umat manusia adalah?",
+"a": "Pandora",
+"wrong": ["Helen", "Medusa", "Psyche"]
+},
+{
+"q": "Pahlawan setengah dewa yang terkenal dengan 12 tugas beratnya (Twelve Labors) adalah?",
+"a": "Heracles",
+"wrong": ["Perseus", "Theseus", "Achilles"]
+},
+{
+"q": "Pahlawan Yunani yang berhasil memenggal kepala monster Medusa adalah?",
+"a": "Perseus",
+"wrong": ["Theseus", "Heracles", "Jason"]
+},
+{
+"q": "Pahlawan Athena yang membunuh monster Minotaur di dalam Labyrinth Kreta adalah?",
+"a": "Theseus",
+"wrong": ["Perseus", "Achilles", "Odysseus"]
+},
+{
+"q": "Pahlawan terhebat Yunani dalam Perang Troya yang memiliki kelemahan hanya di bagian tumitnya adalah?",
+"a": "Achilles",
+"wrong": ["Hector", "Agamemnon", "Ajax"]
+},
+{
+"q": "Raja Ithaca yang terkenal akan kecerdasannya dan perjalanannya selama 10 tahun untuk kembali ke rumah adalah?",
+"a": "Odysseus",
+"wrong": ["Menelaus", "Agamemnon", "Nestor"]
+},
+{
+"q": "Pemimpin kelompok Argonauts yang berlayar untuk mencari Bulu Domba Emas (Golden Fleece) adalah?",
+"a": "Jason",
+"wrong": ["Heracles", "Perseus", "Theseus"]
+},
+{
+"q": "Pahlawan dan pangeran Troya, putra tertua Raja Priam, yang dibunuh oleh Achilles adalah?",
+"a": "Hector",
+"wrong": ["Paris", "Aeneas", "Deiphobus"]
+},
+{
+"q": "Pangeran Troya yang menculik Helen dari Sparta, sehingga memicu Perang Troya adalah?",
+"a": "Paris",
+"wrong": ["Hector", "Aeneas", "Priam"]
+},
+{
+"q": "Wanita yang dianggap paling cantik di dunia, yang penculikannya memicu Perang Troya adalah?",
+"a": "Helen",
+"wrong": ["Penelope", "Andromeda", "Clytemnestra"]
+},
+{
+"q": "Monster wanita berambut ular yang tatapan matanya dapat mengubah manusia menjadi batu adalah?",
+"a": "Medusa",
+"wrong": ["Chimera", "Hydra", "Sphinx"]
+},
+{
+"q": "Monster bertubuh manusia dan berkepala banteng yang dikurung di dalam Labyrinth adalah?",
+"a": "Minotaur",
+"wrong": ["Centaur", "Satyr", "Cerberus"]
+},
+{
+"q": "Anjing berkepala tiga yang menjaga gerbang dunia bawah agar tidak ada jiwa yang kabur adalah?",
+"a": "Cerberus",
+"wrong": ["Orthrus", "Typhon", "Chimera"]
+},
+{
+"q": "Ular naga air berkepala banyak yang kepalanya akan tumbuh dua jika dipotong satu adalah?",
+"a": "Hydra",
+"wrong": ["Python", "Basilisk", "Echidna"]
+},
+{
+"q": "Monster yang memiliki kepala singa, tubuh kambing, ekor ular, dan menyemburkan api adalah?",
+"a": "Chimera",
+"wrong": ["Manticore", "Sphinx", "Griffin"]
+},
+{
+"q": "Kuda putih bersayap ajaib yang lahir dari leher Medusa saat dipenggal adalah?",
+"a": "Pegasus",
+"wrong": ["Hippogriff", "Alicorn", "Centaur"]
+},
+{
+"q": "Makhluk mitologis yang berwujud setengah manusia (bagian atas) dan setengah kuda adalah?",
+"a": "Centaur",
+"wrong": ["Satyr", "Minotaur", "Harpy"]
+},
+{
+"q": "Raksasa bermata satu yang menggembalakan domba dan pandai membuat senjata untuk dewa adalah?",
+"a": "Cyclops",
+"wrong": ["Hecatoncheires", "Titan", "Gigantes"]
+},
+{
+"q": "Makhluk berwajah wanita dan bertubuh burung yang rakus dan suka mencuri makanan adalah?",
+"a": "Harpy",
+"wrong": ["Siren", "Gorgon", "Sphinx"]
+},
+{
+"q": "Makhluk yang memikat para pelaut dengan nyanyian merdunya hingga kapal mereka hancur di karang adalah?",
+"a": "Siren",
+"wrong": ["Nymph", "Naiad", "Harpy"]
+},
+{
+"q": "Raja Kreta yang mengurung Minotaur dan memerintahkan Daedalus untuk membuat Labyrinth adalah?",
+"a": "Minos",
+"wrong": ["Aegeus", "Midas", "Agamemnon"]
+},
+{
+"q": "Penemu dan arsitek jenius yang membuat Labyrinth dan sayap buatan dari bulu burung dan lilin adalah?",
+"a": "Daedalus",
+"wrong": ["Icarus", "Hephaestus", "Pygmalion"]
+},
+{
+"q": "Putra Daedalus yang jatuh ke laut dan tewas karena terbang terlalu dekat dengan matahari adalah?",
+"a": "Icarus",
+"wrong": ["Phaethon", "Bellerophon", "Perseus"]
+},
+{
+"q": "Raja yang dikutuk karena keserakahannya, sehingga semua yang disentuhnya berubah menjadi emas adalah?",
+"a": "Midas",
+"wrong": ["Croesus", "Minos", "Tantalus"]
+},
+{
+"q": "Pemuda tampan yang jatuh cinta pada pantulan wajahnya sendiri di permukaan air adalah?",
+"a": "Narcissus",
+"wrong": ["Adonis", "Endymion", "Ganymede"]
+},
+{
+"q": "Nimfa yang dikutuk oleh Hera sehingga hanya bisa mengulangi kata-kata terakhir orang lain adalah?",
+"a": "Echo",
+"wrong": ["Daphne", "Calypso", "Eurydice"]
+},
+{
+"q": "Pemusik terhebat yang turun ke dunia bawah demi menyelamatkan istrinya, Eurydice, adalah?",
+"a": "Orpheus",
+"wrong": ["Apollo", "Pan", "Hermes"]
+},
+{
+"q": "Raja yang dihukum di Tartarus untuk terus-menerus mendorong batu ke puncak bukit yang selalu menggelinding kembali adalah?",
+"a": "Sisyphus",
+"wrong": ["Tantalus", "Ixion", "Prometheus"]
+},
+{
+"q": "Raja yang dihukum kelaparan dan kehausan abadi, berdiri di kolam air dengan buah-buahan tepat di atas kepalanya adalah?",
+"a": "Tantalus",
+"wrong": ["Sisyphus", "Ixion", "Midas"]
+},
+{
+"q": "Nimfa laut, ibu Achilles, yang mencelupkan anaknya ke Sungai Styx untuk membuatnya kebal adalah?",
+"a": "Thetis",
+"wrong": ["Hera", "Demeter", "Aphrodite"]
+},
+{
+"q": "Sungai utama di dunia bawah yang digunakan dewa-dewi untuk bersumpah tak terlanggar adalah?",
+"a": "Sungai Styx",
+"wrong": ["Sungai Lethe", "Sungai Acheron", "Sungai Phlegethon"]
+},
+{
+"q": "Tukang perahu tua yang menyeberangkan jiwa-jiwa orang mati melintasi sungai-sungai dunia bawah adalah?",
+"a": "Charon",
+"wrong": ["Hades", "Thanatos", "Morpheus"]
+},
+{
+"q": "Sungai pelupaan di dunia bawah, di mana jiwa yang meminum airnya akan melupakan kehidupan masa lalu mereka adalah?",
+"a": "Sungai Lethe",
+"wrong": ["Sungai Styx", "Sungai Cocytus", "Sungai Acheron"]
+},
+{
+"q": "Tempat di dunia bawah yang merupakan surga bagi jiwa-jiwa para pahlawan dan orang benar adalah?",
+"a": "Elysium",
+"wrong": ["Tartarus", "Asphodel Meadows", "Erebus"]
+},
+{
+"q": "Bagian terdalam dan tergelap dari dunia bawah yang digunakan sebagai penjara para Titan adalah?",
+"a": "Tartarus",
+"wrong": ["Elysium", "Asphodel Meadows", "Gunung Olympus"]
+},
+{
+"q": "Putri Raja Minos yang membantu Theseus keluar dari Labyrinth dengan memberinya gulungan benang adalah?",
+"a": "Ariadne",
+"wrong": ["Medea", "Phaedra", "Andromeda"]
+},
+{
+"q": "Penyihir wanita yang jatuh cinta pada Jason dan membantunya mendapatkan Bulu Domba Emas adalah?",
+"a": "Medea",
+"wrong": ["Circe", "Hecate", "Pasiphae"]
+},
+{
+"q": "Penyihir wanita di pulau Aeaea yang mengubah anak buah Odysseus menjadi babi adalah?",
+"a": "Circe",
+"wrong": ["Medea", "Calypso", "Cassandra"]
+},
+{
+"q": "Nimfa laut yang menahan Odysseus di pulaunya (Ogygia) selama tujuh tahun adalah?",
+"a": "Calypso",
+"wrong": ["Circe", "Thetis", "Amphitrite"]
+},
+{
+"q": "Putri Troya yang diberkati dengan kemampuan meramal namun dikutuk agar tidak ada yang mempercayainya adalah?",
+"a": "Cassandra",
+"wrong": ["Hecuba", "Andromache", "Briseis"]
+},
+{
+"q": "Pemahat dari Siprus yang jatuh cinta pada patung wanita buatannya sendiri yang kemudian dihidupkan oleh Aphrodite adalah?",
+"a": "Pygmalion",
+"wrong": ["Daedalus", "Orpheus", "Hephaestus"]
+},
+{
+"q": "Wanita fana penenun ulung yang diubah menjadi laba-laba oleh Athena karena kesombongannya adalah?",
+"a": "Arachne",
+"wrong": ["Medusa", "Penelope", "Ariadne"]
+},
+{
+"q": "Istri Odysseus yang setia menunggunya selama 20 tahun di Ithaca dengan menenun adalah?",
+"a": "Penelope",
+"wrong": ["Helen", "Clytemnestra", "Hecuba"]
+},
+{
+"q": "Dewa tidur dalam mitologi Yunani, saudara kembar dewa kematian, adalah?",
+"a": "Hypnos",
+"wrong": ["Thanatos", "Morpheus", "Erebus"]
+},
+{
+"q": "Dewa mimpi (putra Hypnos) yang bisa mengubah bentuknya menjadi manusia dalam mimpi seseorang adalah?",
+"a": "Morpheus",
+"wrong": ["Phobetor", "Phantasos", "Hermes"]
+},
+{
+"q": "Personifikasi dari kematian yang merupakan saudara kembar Hypnos adalah?",
+"a": "Thanatos",
+"wrong": ["Hades", "Charon", "Ares"]
+},
+{
+"q": "Dewa cinta (padanan Cupid dalam Romawi) yang menembakkan panah asmara ke hati dewa maupun manusia adalah?",
+"a": "Eros",
+"wrong": ["Apollo", "Hermes", "Dionysus"]
+},
+{
+"q": "Wanita fana yang sangat cantik hingga membuat Aphrodite cemburu, dan akhirnya melewati banyak ujian untuk menjadi istri Eros adalah?",
+"a": "Psyche",
+"wrong": ["Helen", "Andromeda", "Eurydice"]
+},
+{
+"q": "Putri Demeter yang diculik ke dunia bawah dan menjadi Ratu dunia bawah bersama Hades adalah?",
+"a": "Persephone",
+"wrong": ["Hecate", "Hera", "Artemis"]
+},
+{
+"q": "Tiga dewi nasib (Moirai) yang memintal, mengukur, dan memotong benang kehidupan terdiri dari Clotho, Lachesis, dan?",
+"a": "Atropos",
+"wrong": ["Nemesis", "Eris", "Tyche"]
+},
+{
+"q": "Dewi keberuntungan, nasib baik, dan kemakmuran suatu kota dalam mitologi Yunani adalah?",
+"a": "Tyche",
+"wrong": ["Nemesis", "Iris", "Hebe"]
+},
+{
+"q": "Dewi pembalasan ilahi yang menghukum manusia atas kesombongan (hubris) mereka terhadap dewa adalah?",
+"a": "Nemesis",
+"wrong": ["Eris", "Hera", "Erinyes"]
+},
+{
+"q": "Tiga dewi pembalasan (Furies) mengerikan yang menghukum pelaku kejahatan, terutama pembunuhan anggota keluarga, disebut?",
+"a": "Erinyes",
+"wrong": ["Moirai", "Gorgon", "Harpy"]
+},
+{
+"q": "Dewi pelangi yang juga bertugas sebagai pembawa pesan para dewa, khususnya untuk Hera, adalah?",
+"a": "Iris",
+"wrong": ["Eos", "Selene", "Nyx"]
+},
+{
+"q": "Dewi fajar bersayap yang membuka gerbang surga setiap pagi untuk kereta matahari adalah?",
+"a": "Eos",
+"wrong": ["Selene", "Hemera", "Iris"]
+},
+{
+"q": "Dewi bulan (sebelum Artemis mengambil alih perannya) yang merupakan saudari Helios dan Eos adalah?",
+"a": "Selene",
+"wrong": ["Artemis", "Hecate", "Nyx"]
+},
+{
+"q": "Dewi sihir, persimpangan jalan, dan ilmu gaib yang sering digambarkan membawa obor ganda adalah?",
+"a": "Hecate",
+"wrong": ["Circe", "Medea", "Selene"]
+},
+{
+"q": "Dewi perselisihan yang melempar Apel Emas di pesta pernikahan Peleus dan Thetis adalah?",
+"a": "Eris",
+"wrong": ["Hera", "Athena", "Aphrodite"]
+},
+{
+"q": "Apel Emas yang memicu Perang Troya dilemparkan Eris dengan tulisan 'Kallisti', yang artinya?",
+"a": "Untuk yang tercantik",
+"wrong": ["Untuk yang terkuat", "Untuk yang tertua", "Untuk yang terbijak"]
+},
+{
+"q": "Monster pusaran air raksasa di selat Messina yang menelan kapal utuh-utuh tiga kali sehari adalah?",
+"a": "Charybdis",
+"wrong": ["Scylla", "Hydra", "Kraken"]
+},
+{
+"q": "Monster laut berkepala enam yang mendiami gua di seberang pusaran air Charybdis adalah?",
+"a": "Scylla",
+"wrong": ["Hydra", "Charybdis", "Typhon"]
+},
+{
+"q": "Bapak dari semua monster berwujud raksasa setengah naga dengan ratusan kepala ular yang pernah mengalahkan Zeus sebelum akhirnya dikurung adalah?",
+"a": "Typhon",
+"wrong": ["Cronus", "Tartarus", "Uranus"]
+},
+{
+"q": "Ibu dari sebagian besar monster Yunani, berwujud setengah wanita cantik dan setengah ular raksasa adalah?",
+"a": "Echidna",
+"wrong": ["Medusa", "Chimera", "Sphinx"]
+},
+{
+"q": "Raksasa perunggu pelindung pulau Kreta yang diciptakan oleh Hephaestus, dan akhirnya dikalahkan oleh Jason dan Medea adalah?",
+"a": "Talos",
+"wrong": ["Minotaur", "Cyclops", "Hecatoncheires"]
+},
+{
+"q": "Burung buas yang dikirim Zeus untuk memakan hati Prometheus setiap hari sebagai hukuman adalah?",
+"a": "Elang Kaukasus",
+"wrong": ["Harpy", "Burung Stymphalian", "Phoenix"]
+},
+{
+"q": "Singa yang kulitnya tidak bisa ditembus oleh senjata apapun, yang akhirnya dicekik mati oleh Heracles pada tugas pertamanya adalah?",
+"a": "Singa Nemea",
+"wrong": ["Singa Cithaeron", "Chimera", "Manticore"]
+},
+{
+"q": "Babi hutan raksasa yang dikirim Artemis untuk menghancurkan wilayah Raja Oeneus, memicu perburuan besar-besaran oleh para pahlawan Yunani adalah?",
+"a": "Babi Hutan Calydonian",
+"wrong": ["Babi Hutan Erymanthian", "Banteng Kreta", "Minotaur"]
+},
+{
+"q": "Tiga wanita penyihir tua (Graeae) yang harus berbagi satu mata dan satu gigi, berhasil ditipu oleh pahlawan siapa?",
+"a": "Perseus",
+"wrong": ["Theseus", "Heracles", "Jason"]
+},
+{
+"q": "Titan perwujudan hukum alam dan keadilan ilahi yang sering digambarkan membawa timbangan adalah?",
+"a": "Themis",
+"wrong": ["Dike", "Nemesis", "Athena"]
+},
+{
+"q": "Dewa alam liar, penggembala, dan penguasa padang rumput yang bertubuh setengah manusia dan setengah kambing adalah?",
+"a": "Pan",
+"wrong": ["Satyr", "Dionysus", "Hermes"]
+},
+{
+"q": "Makhluk pengiring Dionysus yang suka berpesta dan berwujud setengah manusia setengah kambing disebut?",
+"a": "Satyr",
+"wrong": ["Centaur", "Nymph", "Silenus"]
+},
+{
+"q": "Pemuda yang dipotong-potong oleh ayahnya (Tantalus) untuk disajikan kepada dewa, namun dihidupkan kembali dengan tulang bahu dari gading adalah?",
+"a": "Pelops",
+"wrong": ["Orestes", "Agamemnon", "Atreus"]
+},
+{
+"q": "Saudara Agamemnon dan suami sah dari Helen yang kerajaannya berada di Sparta adalah?",
+"a": "Menelaus",
+"wrong": ["Odysseus", "Achilles", "Patroclus"]
+},
+{
+"q": "Sahabat karib Achilles yang tewas dalam Perang Troya oleh Hector setelah meminjam baju zirah Achilles adalah?",
+"a": "Patroclus",
+"wrong": ["Ajax", "Diomedes", "Nestor"]
+},
+{
+"q": "Pahlawan Yunani penunggang Pegasus yang berhasil membunuh monster Chimera adalah?",
+"a": "Bellerophon",
+"wrong": ["Perseus", "Heracles", "Theseus"]
+},
+{
+"q": "Tempat peramal paling suci dan terkenal di Yunani Kuno, di mana pendeta Pythia menyampaikan nubuat dewa Apollo adalah di?",
+"a": "Delphi",
+"wrong": ["Athena", "Sparta", "Thebes"]
+},
+{
+"q": "Tas gaib pemberian para nimfa (atau Hermes) kepada Perseus yang digunakan untuk menyimpan kepala Medusa disebut?",
+"a": "Kibisis",
+"wrong": ["Aegis", "Caduceus", "Cornucopia"]
+},
+{
+"q": "Tanduk ajaib dari kambing Amalthea yang melimpahkan makanan tanpa henti, menjadi simbol kelimpahan dan kemakmuran adalah?",
+"a": "Cornucopia",
+"wrong": ["Aegis", "Caduceus", "Thyrsus"]
+}
+]

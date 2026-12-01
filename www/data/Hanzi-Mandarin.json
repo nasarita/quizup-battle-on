@@ -1,0 +1,302 @@
+[
+  {
+    "q": "Apa arti dari hanzi '人' (rén)?",
+    "a": "Orang / Manusia",
+    "wrong": ["Besar", "Langit", "Gunung"]
+  },
+  {
+    "q": "Hanzi '水' dibaca sebagai 'shuǐ'. Apa artinya?",
+    "a": "Air",
+    "wrong": ["Api", "Tanah", "Angin"]
+  },
+  {
+    "q": "Manakah hanzi yang berarti 'Besar' (dà)?",
+    "a": "大",
+    "wrong": ["太", "天", "小"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '山' yang berarti gunung?",
+    "a": "shān",
+    "wrong": ["chuān", "tiān", "shuǐ"]
+  },
+  {
+    "q": "Apa arti dari hanzi '吃' dalam kata '吃饭' (chīfàn)?",
+    "a": "Makan",
+    "wrong": ["Minum", "Tidur", "Masak"]
+  },
+  {
+    "q": "Hanzi '喝' (hē) memiliki arti?",
+    "a": "Minum",
+    "wrong": ["Makan", "Melihat", "Mendengar"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '好' yang berarti baik/bagus?",
+    "a": "hǎo",
+    "wrong": ["nǚ", "zǐ", "mā"]
+  },
+  {
+    "q": "Hanzi '看' dalam '看书' (kàn shū) berarti?",
+    "a": "Melihat / Membaca",
+    "wrong": ["Menulis", "Mendengar", "Berbicara"]
+  },
+  {
+    "q": "Manakah hanzi yang memiliki arti 'Keluarga / Rumah' (jiā)?",
+    "a": "家",
+    "wrong": ["学", "字", "安"]
+  },
+  {
+    "q": "Apa arti dari hanzi '去' (qù)?",
+    "a": "Pergi",
+    "wrong": ["Datang", "Pulang", "Masuk"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '来' yang berarti datang?",
+    "a": "lái",
+    "wrong": ["qù", "huí", "zǒu"]
+  },
+  {
+    "q": "Hanzi '学' dalam kata '学习' (xuéxí) memiliki arti?",
+    "a": "Belajar",
+    "wrong": ["Mengajar", "Bekerja", "Bermain"]
+  },
+  {
+    "q": "Kata '医院' (yīyuàn) menggunakan dua hanzi. Apa artinya?",
+    "a": "Rumah Sakit",
+    "wrong": ["Sekolah", "Toko", "Restoran"]
+  },
+  {
+    "q": "Hanzi '冷' (lěng) berarti?",
+    "a": "Dingin",
+    "wrong": ["Panas", "Hangat", "Sejuk"]
+  },
+  {
+    "q": "Apa arti dari hanzi '热' (rè)?",
+    "a": "Panas",
+    "wrong": ["Dingin", "Hujan", "Berawan"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '朋友' yang berarti teman?",
+    "a": "péngyou",
+    "wrong": ["tóngxué", "lǎoshī", "jiārén"]
+  },
+  {
+    "q": "Manakah dari berikut ini yang merupakan hanzi untuk 'Terima kasih' (xièxie)?",
+    "a": "谢谢",
+    "wrong": ["再见", "你好", "客气"]
+  },
+  {
+    "q": "Hanzi '爱' (ài) memiliki arti?",
+    "a": "Cinta / Suka",
+    "wrong": ["Benci", "Rindu", "Marah"]
+  },
+  {
+    "q": "Apa arti hanzi '买' (mǎi)?",
+    "a": "Membeli",
+    "wrong": ["Menjual", "Membayar", "Meminjam"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '老师' yang berarti guru?",
+    "a": "lǎoshī",
+    "wrong": ["xuéshēng", "yīshēng", "xiānsheng"]
+  },
+  {
+    "q": "Kata '天气' dibaca sebagai 'tiānqì'. Apa arti dari kata ini?",
+    "a": "Cuaca",
+    "wrong": ["Waktu", "Udara", "Musim"]
+  },
+  {
+    "q": "Hanzi '多' dalam kata '多少' (duōshao) berarti?",
+    "a": "Banyak",
+    "wrong": ["Sedikit", "Besar", "Kecil"]
+  },
+  {
+    "q": "Manakah hanzi yang berarti 'Sedikit' (shǎo)?",
+    "a": "少",
+    "wrong": ["小", "多", "大"]
+  },
+  {
+    "q": "Apa arti dari hanzi '书' (shū)?",
+    "a": "Buku",
+    "wrong": ["Kertas", "Pena", "Meja"]
+  },
+  {
+    "q": "Hanzi '钱' (qián) memiliki arti?",
+    "a": "Uang",
+    "wrong": ["Harga", "Emas", "Barang"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '听' yang berarti mendengar?",
+    "a": "tīng",
+    "wrong": ["shuō", "dú", "xiě"]
+  },
+  {
+    "q": "Kata '说' (shuō) berarti?",
+    "a": "Berbicara / Berkata",
+    "wrong": ["Mendengar", "Membaca", "Menulis"]
+  },
+  {
+    "q": "Hanzi '写' dalam kata '写字' (xiězì) berarti?",
+    "a": "Menulis",
+    "wrong": ["Membaca", "Menggambar", "Menghitung"]
+  },
+  {
+    "q": "Apa arti dari hanzi '读' (dú)?",
+    "a": "Membaca (bersuara)",
+    "wrong": ["Menulis", "Melihat", "Menghafal"]
+  },
+  {
+    "q": "Hanzi '猫' (māo) berarti?",
+    "a": "Kucing",
+    "wrong": ["Anjing", "Burung", "Ikan"]
+  },
+  {
+    "q": "Apa arti dari hanzi '狗' (gǒu)?",
+    "a": "Anjing",
+    "wrong": ["Kucing", "Kuda", "Sapi"]
+  },
+  {
+    "q": "Hanzi '月' (yuè) memiliki arti?",
+    "a": "Bulan",
+    "wrong": ["Matahari", "Bintang", "Tahun"]
+  },
+  {
+    "q": "Kata '日' (rì) dalam penanggalan berarti?",
+    "a": "Hari / Tanggal",
+    "wrong": ["Bulan", "Tahun", "Minggu"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '年' yang berarti tahun?",
+    "a": "nián",
+    "wrong": ["yuè", "rì", "tiān"]
+  },
+  {
+    "q": "Apa arti hanzi '今' dalam kata '今天' (jīntiān)?",
+    "a": "Sekarang / Hari ini",
+    "wrong": ["Kemarin", "Besok", "Lusa"]
+  },
+  {
+    "q": "Hanzi '明' dalam kata '明天' (míngtiān) berarti?",
+    "a": "Besok / Terang",
+    "wrong": ["Kemarin", "Hari ini", "Malam"]
+  },
+  {
+    "q": "Hanzi '昨' dalam kata '昨天' (zuótiān) berarti?",
+    "a": "Kemarin",
+    "wrong": ["Besok", "Hari ini", "Minggu depan"]
+  },
+  {
+    "q": "Apa arti dari hanzi '上' (shàng)?",
+    "a": "Atas / Naik",
+    "wrong": ["Bawah", "Dalam", "Luar"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '下' yang berarti bawah atau turun?",
+    "a": "xià",
+    "wrong": ["shàng", "zhōng", "lǐ"]
+  },
+  {
+    "q": "Hanzi '中' dalam '中国' (Zhōngguó) memiliki arti?",
+    "a": "Tengah",
+    "wrong": ["Utara", "Selatan", "Timur"]
+  },
+  {
+    "q": "Hanzi '国' dalam kata '中国' (Zhōngguó) berarti?",
+    "a": "Negara",
+    "wrong": ["Kota", "Desa", "Dunia"]
+  },
+  {
+    "q": "Apa arti hanzi '电' dalam '电视' (diànshì) atau '电话' (diànhuà)?",
+    "a": "Listrik / Elektronik",
+    "wrong": ["Suara", "Gambar", "Mesin"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '车' yang berarti kendaraan/mobil?",
+    "a": "chē",
+    "wrong": ["chuán", "fēijī", "lù"]
+  },
+  {
+    "q": "Hanzi '开' dalam '开车' (kāichē) atau '开门' (kāimén) berarti?",
+    "a": "Membuka / Mengemudi",
+    "wrong": ["Menutup", "Berhenti", "Mengunci"]
+  },
+  {
+    "q": "Apa arti dari hanzi '坐' (zuò)?",
+    "a": "Duduk / Naik (kendaraan)",
+    "wrong": ["Berdiri", "Berjalan", "Berlari"]
+  },
+  {
+    "q": "Hanzi '住' dalam '住在哪里' (zhù zài nǎlǐ) memiliki arti?",
+    "a": "Tinggal / Menetap",
+    "wrong": ["Bekerja", "Belajar", "Berlibur"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '睡觉' yang berarti tidur?",
+    "a": "shuìjiào",
+    "wrong": ["qǐchuáng", "xǐzǎo", "xiūxi"]
+  },
+  {
+    "q": "Apa arti hanzi '工作' (gōngzuò)?",
+    "a": "Bekerja / Pekerjaan",
+    "wrong": ["Belajar", "Istirahat", "Olahraga"]
+  },
+  {
+    "q": "Hanzi '高兴' (gāoxìng) berarti?",
+    "a": "Senang / Gembira",
+    "wrong": ["Sedih", "Marah", "Takut"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '漂亮' yang berarti cantik?",
+    "a": "piàoliang",
+    "wrong": ["cōngming", "kě'ài", "shuài"]
+  },
+  {
+    "q": "Hanzi '想' (xiǎng) memiliki arti?",
+    "a": "Ingin / Rindu / Berpikir",
+    "wrong": ["Tahu", "Bisa", "Harus"]
+  },
+  {
+    "q": "Apa arti dari hanzi '会' (huì)?",
+    "a": "Bisa (karena belajar) / Akan",
+    "wrong": ["Tidak boleh", "Sedang", "Sudah"]
+  },
+  {
+    "q": "Hanzi '能' (néng) berarti?",
+    "a": "Bisa / Mampu",
+    "wrong": ["Ingin", "Suka", "Perlu"]
+  },
+  {
+    "q": "Apa arti hanzi '请' dalam kata '请问' (qǐngwèn)?",
+    "a": "Silakan / Tolong / Permisi",
+    "wrong": ["Maaf", "Terima kasih", "Sama-sama"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '叫' dalam '你叫什么名字' (siapa namamu)?",
+    "a": "jiào",
+    "wrong": ["shì", "xìng", "wèn"]
+  },
+  {
+    "q": "Hanzi '认识' (rènshi) berarti?",
+    "a": "Kenal / Mengenal",
+    "wrong": ["Lupa", "Bertemu", "Mencari"]
+  },
+  {
+    "q": "Apa arti dari hanzi '回' dalam '回家' (huíjiā)?",
+    "a": "Kembali / Pulang",
+    "wrong": ["Pergi", "Datang", "Keluar"]
+  },
+  {
+    "q": "Hanzi '米' dalam '米饭' (mǐfàn) berarti?",
+    "a": "Beras / Nasi",
+    "wrong": ["Mie", "Roti", "Sayur"]
+  },
+  {
+    "q": "Bagaimana cara membaca hanzi '茶' yang berarti teh?",
+    "a": "chá",
+    "wrong": ["kāfēi", "niúnǎi", "guǒzhī"]
+  },
+  {
+    "q": "Hanzi '菜' dalam '中国菜' (Zhōngguócài) berarti?",
+    "a": "Masakan / Sayuran",
+    "wrong": ["Buah", "Minuman", "Kue"]
+  }
+]

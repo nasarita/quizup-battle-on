@@ -1,0 +1,902 @@
+[
+  {
+    "q": "Apa konsep dasar dari Hukum Permintaan?",
+    "a": "Harga naik, jumlah yang diminta turun",
+    "wrong": [
+      "Harga naik, jumlah yang ditawarkan naik",
+      "Biaya tetap tidak berubah berapapun produksi",
+      "Hanya ada satu penjual yang menguasai pasar"
+    ]
+  },
+  {
+    "q": "Apa konsep dasar dari Hukum Penawaran?",
+    "a": "Harga naik, jumlah yang ditawarkan naik",
+    "wrong": [
+      "Harga naik, jumlah yang diminta turun",
+      "Tambahan kepuasan semakin berkurang",
+      "Pendapatan naik, permintaan barang inferior turun"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Biaya Tetap (Fixed Cost)?",
+    "a": "Biaya yang tidak berubah berapapun jumlah produksi",
+    "wrong": [
+      "Biaya yang berubah seiring dengan jumlah produksi",
+      "Jumlah dari biaya tetap dan biaya variabel",
+      "Tambahan biaya karena memproduksi satu unit tambahan"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Biaya Variabel (Variable Cost)?",
+    "a": "Biaya yang berubah seiring dengan jumlah produksi",
+    "wrong": [
+      "Biaya yang tidak berubah berapapun jumlah produksi",
+      "Biaya total dibagi dengan jumlah output yang diproduksi",
+      "Hasil kali antara harga jual dan jumlah barang"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Biaya Total (Total Cost)?",
+    "a": "Jumlah dari biaya tetap dan biaya variabel",
+    "wrong": [
+      "Selisih antara total pendapatan dan biaya eksplisit",
+      "Biaya total dibagi dengan jumlah output",
+      "Tambahan biaya dari satu unit tambahan produksi"
+    ]
+  },
+  {
+    "q": "Bagaimana cara menghitung Biaya Rata-Rata (Average Cost)?",
+    "a": "Biaya total dibagi dengan jumlah output yang diproduksi",
+    "wrong": [
+      "Hasil kali antara harga jual dan jumlah barang yang terjual",
+      "Tambahan biaya karena memproduksi satu unit tambahan",
+      "Biaya tetap dibagi dengan jumlah output"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Biaya Marjinal (Marginal Cost)?",
+    "a": "Tambahan biaya karena memproduksi satu unit tambahan",
+    "wrong": [
+      "Tambahan penerimaan dari penjualan satu unit tambahan",
+      "Biaya total dibagi dengan jumlah output",
+      "Biaya yang sudah dikeluarkan dan tidak dapat dipulihkan"
+    ]
+  },
+  {
+    "q": "Bagaimana cara menghitung Penerimaan Total (Total Revenue)?",
+    "a": "Hasil kali antara harga jual dan jumlah barang yang terjual",
+    "wrong": [
+      "Selisih antara total pendapatan dan total biaya",
+      "Tambahan penerimaan dari penjualan satu unit tambahan",
+      "Biaya total dibagi dengan jumlah output"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Penerimaan Marjinal (Marginal Revenue)?",
+    "a": "Tambahan penerimaan dari penjualan satu unit tambahan",
+    "wrong": [
+      "Tambahan biaya karena memproduksi satu unit tambahan",
+      "Hasil kali antara harga jual dan jumlah barang",
+      "Tingkat kepekaan perubahan permintaan akibat harga"
+    ]
+  },
+  {
+    "q": "Apa karakteristik utama dari Pasar Monopoli?",
+    "a": "Struktur pasar dengan satu penjual tunggal yang menguasai pasar",
+    "wrong": [
+      "Pasar dengan banyak penjual dan pembeli serta produk homogen",
+      "Pasar yang dikuasai oleh beberapa perusahaan besar",
+      "Pasar dengan banyak penjual menjual produk mirip tapi berbeda corak"
+    ]
+  },
+  {
+    "q": "Apa karakteristik utama dari Pasar Persaingan Sempurna?",
+    "a": "Pasar dengan banyak penjual dan pembeli serta produk homogen",
+    "wrong": [
+      "Struktur pasar dengan satu penjual tunggal yang menguasai pasar",
+      "Pasar yang dikuasai oleh beberapa perusahaan besar",
+      "Pasar dengan satu pembeli dan banyak penjual"
+    ]
+  },
+  {
+    "q": "Apa karakteristik utama dari Pasar Oligopoli?",
+    "a": "Pasar yang dikuasai oleh beberapa perusahaan besar",
+    "wrong": [
+      "Pasar dengan banyak penjual dan pembeli serta produk homogen",
+      "Struktur pasar dengan satu penjual tunggal yang menguasai pasar",
+      "Pasar dengan banyak penjual dan satu pembeli"
+    ]
+  },
+  {
+    "q": "Apa karakteristik utama dari Pasar Persaingan Monopolistik?",
+    "a": "Pasar dengan banyak penjual menjual produk yang mirip tapi berbeda corak",
+    "wrong": [
+      "Pasar dengan banyak penjual dan pembeli serta produk homogen",
+      "Pasar yang dikuasai oleh beberapa perusahaan besar",
+      "Struktur pasar dengan satu penjual tunggal yang menguasai pasar"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Elastisitas Permintaan?",
+    "a": "Tingkat kepekaan perubahan jumlah permintaan akibat perubahan harga",
+    "wrong": [
+      "Tingkat kepekaan perubahan jumlah penawaran akibat perubahan harga",
+      "Perubahan permintaan suatu barang akibat perubahan harga barang lain",
+      "Perubahan permintaan barang akibat perubahan pendapatan konsumen"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Elastisitas Penawaran?",
+    "a": "Tingkat kepekaan perubahan jumlah penawaran akibat perubahan harga",
+    "wrong": [
+      "Tingkat kepekaan perubahan jumlah permintaan akibat perubahan harga",
+      "Perubahan permintaan suatu barang akibat perubahan harga barang lain",
+      "Perubahan permintaan barang akibat perubahan pendapatan"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Elastisitas Silang?",
+    "a": "Perubahan permintaan suatu barang akibat perubahan harga barang lain",
+    "wrong": [
+      "Tingkat kepekaan perubahan jumlah permintaan akibat perubahan harga",
+      "Perubahan permintaan barang akibat perubahan pendapatan konsumen",
+      "Tambahan kepuasan dari konsumsi satu unit tambahan"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Elastisitas Pendapatan?",
+    "a": "Perubahan permintaan barang akibat perubahan pendapatan konsumen",
+    "wrong": [
+      "Perubahan permintaan suatu barang akibat perubahan harga barang lain",
+      "Tingkat kepekaan perubahan jumlah penawaran akibat perubahan harga",
+      "Selisih antara harga maksimum dan harga pasar"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Barang Normal?",
+    "a": "Barang yang permintaannya meningkat saat pendapatan konsumen naik",
+    "wrong": [
+      "Barang yang permintaannya menurun saat pendapatan konsumen naik",
+      "Barang yang dapat saling menggantikan dalam penggunaannya",
+      "Barang yang saling melengkapi dalam penggunaannya"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Barang Inferior?",
+    "a": "Barang yang permintaannya menurun saat pendapatan konsumen naik",
+    "wrong": [
+      "Barang yang permintaannya meningkat saat pendapatan konsumen naik",
+      "Barang yang tidak terpengaruh oleh pendapatan",
+      "Barang yang bersifat non-excludable dan non-rivalrous"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Barang Substitusi?",
+    "a": "Barang yang dapat saling menggantikan dalam penggunaannya",
+    "wrong": [
+      "Barang yang saling melengkapi dalam penggunaannya",
+      "Barang yang permintaannya menurun saat pendapatan naik",
+      "Barang yang tidak memiliki pengganti sama sekali"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Barang Komplementer?",
+    "a": "Barang yang saling melengkapi dalam penggunaannya",
+    "wrong": [
+      "Barang yang dapat saling menggantikan dalam penggunaannya",
+      "Barang yang permintaannya meningkat saat pendapatan naik",
+      "Barang yang bebas dikonsumsi oleh siapa saja"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Utilitas (Utility)?",
+    "a": "Tingkat kepuasan yang diperoleh konsumen dari mengonsumsi barang",
+    "wrong": [
+      "Tambahan biaya karena memproduksi satu unit tambahan",
+      "Hasil kali antara harga jual dan jumlah barang",
+      "Nilai pengorbanan saat memilih satu alternatif pilihan"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Utilitas Marjinal (Marginal Utility)?",
+    "a": "Tambahan kepuasan dari konsumsi satu unit tambahan barang",
+    "wrong": [
+      "Tingkat kepuasan total dari seluruh barang yang dikonsumsi",
+      "Tambahan biaya karena memproduksi satu unit tambahan",
+      "Pendapatan tambahan dari penjualan satu unit produk"
+    ]
+  },
+  {
+    "q": "Apa bunyi Hukum Utilitas Marjinal yang Menurun?",
+    "a": "Kepuasan tambahan akan semakin berkurang jika konsumsi terus ditambah",
+    "wrong": [
+      "Kepuasan total akan selalu menurun jika konsumsi ditambah",
+      "Harga naik maka jumlah barang yang diminta akan turun",
+      "Biaya produksi akan meningkat seiring bertambahnya output"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Kurva Indiferens (Indifference Curve)?",
+    "a": "Kurva yang menunjukkan kombinasi konsumsi barang yang memberikan kepuasan sama",
+    "wrong": [
+      "Garis yang menunjukkan kombinasi barang yang dapat dibeli dengan anggaran",
+      "Grafik kombinasi maksimum output dari sumber daya yang ada",
+      "Kurva yang menunjukkan hubungan harga dan jumlah permintaan"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Garis Anggaran (Budget Line)?",
+    "a": "Kombinasi barang yang dapat dibeli dengan anggaran dan harga tertentu",
+    "wrong": [
+      "Kurva yang menunjukkan tingkat kepuasan yang sama bagi konsumen",
+      "Kurva penawaran jangka pendek perusahaan",
+      "Grafik ketimpangan distribusi pendapatan masyarakat"
+    ]
+  },
+  {
+    "q": "Kapan kondisi Keseimbangan Konsumen tercapai?",
+    "a": "Kondisi saat konsumen mencapai kepuasan maksimum dengan anggaran terbatas",
+    "wrong": [
+      "Kondisi saat jumlah permintaan sama dengan jumlah penawaran di pasar",
+      "Kondisi saat produsen memperoleh laba minimum",
+      "Kondisi saat biaya total sama dengan penerimaan total"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Surplus Konsumen?",
+    "a": "Selisih antara harga maksimum yang sanggup dibayar dan harga pasar",
+    "wrong": [
+      "Selisih antara harga yang diterima produsen dan biaya produksi minimum",
+      "Jumlah total dari permintaan dan penawaran di pasar",
+      "Keuntungan bersih yang diperoleh perusahaan monopolistik"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Surplus Produsen?",
+    "a": "Selisih antara harga yang diterima produsen dan biaya produksi minimum",
+    "wrong": [
+      "Selisih antara harga maksimum yang sanggup dibayar konsumen dan harga pasar",
+      "Total pendapatan dikurangi biaya eksplisit dan implisit",
+      "Tambahan keuntungan dari penjualan satu unit tambahan"
+    ]
+  },
+  {
+    "q": "Bagaimana Keseimbangan Pasar terbentuk?",
+    "a": "Titik potong antara kurva permintaan dan kurva penawaran",
+    "wrong": [
+      "Titik potong antara biaya tetap dan biaya variabel",
+      "Titik potong antara garis anggaran dan kurva indiferens",
+      "Titik saat utilitas marjinal bernilai nol"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Harga Keseimbangan (Equilibrium Price)?",
+    "a": "Harga saat jumlah barang yang diminta sama dengan yang ditawarkan",
+    "wrong": [
+      "Harga tertinggi yang ditetapkan oleh pemerintah di pasar",
+      "Harga terendah yang ditetapkan untuk melindungi produsen",
+      "Harga jual rata-rata produk di pasar monopolistik"
+    ]
+  },
+  {
+    "q": "Apa arti dari kondisi Excess Demand?",
+    "a": "Kondisi saat jumlah permintaan melebihi jumlah penawaran (kekurangan barang)",
+    "wrong": [
+      "Kondisi saat jumlah penawaran melebihi jumlah permintaan (kelebihan barang)",
+      "Kondisi saat harga pasar berada di atas harga keseimbangan",
+      "Kondisi saat produsen mengalami kerugian besar"
+    ]
+  },
+  {
+    "q": "Apa arti dari kondisi Excess Supply?",
+    "a": "Kondisi saat jumlah penawaran melebihi jumlah permintaan (kelebihan barang)",
+    "wrong": [
+      "Kondisi saat jumlah permintaan melebihi jumlah penawaran (kekurangan barang)",
+      "Kondisi saat terjadi kelangkaan barang di pasar",
+      "Kondisi saat konsumen tidak memiliki anggaran sama sekali"
+    ]
+  },
+  {
+    "q": "Apa tujuan dari penetapan Harga Maksimum (Ceiling Price)?",
+    "a": "Batas atas harga resmi yang ditetapkan pemerintah untuk melindungi konsumen",
+    "wrong": [
+      "Batas bawah harga resmi yang ditetapkan pemerintah untuk melindungi produsen",
+      "Pajak proporsional yang dibebankan kepada penjual",
+      "Subsidi yang diberikan untuk menurunkan biaya produksi"
+    ]
+  },
+  {
+    "q": "Apa tujuan dari penetapan Harga Minimum (Floor Price)?",
+    "a": "Batas bawah harga resmi yang ditetapkan pemerintah untuk melindungi produsen",
+    "wrong": [
+      "Batas atas harga resmi yang ditetapkan pemerintah untuk melindungi konsumen",
+      "Pajak tetap yang ditarik dari pendapatan masyarakat",
+      "Kebijakan untuk mengatasi eksternalitas negatif"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Pajak Proporsional?",
+    "a": "Pajak dengan persentase tetap dari harga atau nilai transaksi",
+    "wrong": [
+      "Pajak dengan nominal tetap tanpa memandang tingkat output",
+      "Bantuan keuangan dari pemerintah untuk produsen",
+      "Biaya yang harus dibayar konsumen saat membeli barang"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Pajak Tetap (Lump-sum Tax)?",
+    "a": "Pajak dengan nominal tetap tanpa memandang tingkat output atau pendapatan",
+    "wrong": [
+      "Pajak dengan persentase tetap dari harga atau nilai transaksi",
+      "Pajak progresif berdasarkan besar kecilnya kekayaan",
+      "Subsidi tetap yang diberikan kepada perusahaan"
+    ]
+  },
+  {
+    "q": "Apa yang dianalisis dalam kajian Insiden Pajak (Tax Incidence)?",
+    "a": "Analisis mengenai siapa yang sebenarnya menanggung beban pajak",
+    "wrong": [
+      "Besarnya pendapatan pemerintah dari sektor perpajakan",
+      "Dampak subsidi terhadap penurunan harga barang di pasar",
+      "Kerugian akibat kegagalan pasar dalam alokasi sumber daya"
+    ]
+  },
+  {
+    "q": "Apa fungsi dari Subsidi Pemerintah dalam pasar?",
+    "a": "Bantuan keuangan dari pemerintah untuk menurunkan biaya produksi atau harga",
+    "wrong": [
+      "Pungutan tambahan untuk mengurangi jumlah konsumsi barang",
+      "Pembatasan jumlah barang yang boleh diproduksi perusahaan",
+      "Penetapan batas atas harga demi melindungi konsumen"
+    ]
+  },
+  {
+    "q": "Kapan kondisi Efisiensi Alokatif tercapai di pasar?",
+    "a": "Kondisi saat harga sama dengan biaya marjinal produksi",
+    "wrong": [
+      "Produksi barang pada tingkat biaya rata-rata minimum",
+      "Kondisi saat laba perusahaan mencapai titik maksimum",
+      "Kondisi saat tidak ada lagi barang yang tersisa di gudang"
+    ]
+  },
+  {
+    "q": "Kapan kondisi Efisiensi Produktif tercapai?",
+    "a": "Produksi barang pada tingkat biaya rata-rata minimum",
+    "wrong": [
+      "Kondisi saat harga sama dengan biaya marjinal produksi",
+      "Kondisi saat tercapai surplus konsumen tertinggi",
+      "Kondisi saat pasar dikuasai oleh satu perusahaan tunggal"
+    ]
+  },
+  {
+    "q": "Apa penyebab terjadinya Kerugian Beban Deadweight (Deadweight Loss)?",
+    "a": "Hilangnya surplus ekonomi akibat distorsi pasar seperti pajak atau monopoli",
+    "wrong": [
+      "Kenaikan pendapatan total akibat penerapan harga keseimbangan",
+      "Bertambahnya surplus konsumen karena subsidi pemerintah",
+      "Peningkatan efisiensi alokatif dalam pasar bersaing sempurna"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Eksternalitas Positif?",
+    "a": "Dampak menguntungkan dari suatu kegiatan ekonomi bagi pihak ketiga",
+    "wrong": [
+      "Dampak merugikan dari suatu kegiatan ekonomi bagi pihak ketiga",
+      "Keuntungan finansial yang diperoleh perusahaan dari penjualan produk",
+      "Kepuasan tambahan yang diperoleh dari konsumsi barang"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Eksternalitas Negatif?",
+    "a": "Dampak merugikan dari suatu kegiatan ekonomi bagi pihak ketiga",
+    "wrong": [
+      "Dampak menguntungkan dari suatu kegiatan ekonomi bagi pihak ketiga",
+      "Kerugian finansial akibat salah prediksi harga pasar",
+      "Penurunan kepuasan karena hukum utilitas marjinal menurun"
+    ]
+  },
+  {
+    "q": "Apa inti dari Teorema Coase dalam mengatasi eksternalitas?",
+    "a": "Penyelesaian masalah eksternalitas melalui negosiasi swasta tanpa campur tangan pemerintah",
+    "wrong": [
+      "Pemberian pajak tinggi kepada setiap perusahaan pencemar lingkungan",
+      "Pengambilalihan seluruh perusahaan swasta oleh badan pemerintah",
+      "Penetapan harga maksimum untuk barang yang mencemari lingkungan"
+    ]
+  },
+  {
+    "q": "Apa karakteristik dari Barang Publik (Public Goods)?",
+    "a": "Barang yang non-excludable dan non-rivalrous",
+    "wrong": [
+      "Barang yang bersifat excludable dan rivalrous",
+      "Barang yang hanya bisa dibeli oleh kalangan masyarakat kaya",
+      "Barang yang produksinya dimonopoli oleh perusahaan swasta"
+    ]
+  },
+  {
+    "q": "Apa karakteristik dari Barang Privat (Private Goods)?",
+    "a": "Barang yang bersifat excludable dan rivalrous",
+    "wrong": [
+      "Barang yang non-excludable dan non-rivalrous",
+      "Barang yang dapat dinikmati semua orang secara gratis",
+      "Barang yang disediakan langsung oleh pemerintah pusat"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Free Rider Problem?",
+    "a": "Fenomena menikmati manfaat barang publik tanpa ikut membayar",
+    "wrong": [
+      "Kebiasaan menggunakan transportasi umum tanpa tiket resmi",
+      "Kondisi produsen menjual barang di bawah harga modal",
+      "Praktik kolusi antar perusahaan dalam pasar oligopoli"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Informasi Asimetris?",
+    "a": "Kondisi saat satu pihak memiliki informasi lebih banyak dibanding pihak lain",
+    "wrong": [
+      "Kondisi saat semua pelaku pasar memiliki informasi yang sempurna",
+      "Perbedaan harga produk yang mencolok antara satu wilayah dan wilayah lain",
+      "Ketidakseimbangan antara jumlah permintaan dan penawaran"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Seleksi Merugikan (Adverse Selection)?",
+    "a": "Masalah informasi asimetris sebelum transaksi terjadi",
+    "wrong": [
+      "Perubahan perilaku yang lebih berisiko setelah kontrak disepakati",
+      "Kegagalan pasar dalam menyediakan barang publik bagi masyarakat",
+      "Penurunan kualitas produk akibat persaingan ketat antar perusahaan"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Moral Hazard?",
+    "a": "Perubahan perilaku yang lebih berisiko setelah terlindungi oleh kontrak atau asuransi",
+    "wrong": [
+      "Masalah informasi asimetris yang terjadi sebelum transaksi dilakukan",
+      "Tindakan curang perusahaan untuk menjatuhkan pesaing bisnis",
+      "Penolakan konsumen untuk membayar pajak yang ditetapkan pemerintah"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Faktor Produksi?",
+    "a": "Sumber daya yang digunakan untuk menghasilkan barang dan jasa",
+    "wrong": [
+      "Hasil akhir dari proses pengolahan barang di pabrik",
+      "Biaya total yang dikeluarkan perusahaan untuk membeli bahan baku",
+      "Keuntungan bersih yang diperoleh pemilik perusahaan"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan faktor produksi Tanah (Land)?",
+    "a": "Faktor produksi berupa sumber daya alam",
+    "wrong": [
+      "Faktor produksi berupa usaha fisik dan mental manusia",
+      "Faktor produksi berupa alat, mesin, dan infrastruktur",
+      "Kemampuan mengorganisasi faktor produksi guna mengambil risiko"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan faktor produksi Tenaga Kerja (Labor)?",
+    "a": "Faktor produksi berupa usaha fisik dan mental manusia",
+    "wrong": [
+      "Faktor produksi berupa sumber daya alam yang tersedia di bumi",
+      "Faktor produksi berupa uang dan modal mesin pabrik",
+      "Kemampuan manajerial dalam menjalankan suatu usaha"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan faktor produksi Modal (Capital)?",
+    "a": "Faktor produksi berupa alat, mesin, dan infrastruktur",
+    "wrong": [
+      "Faktor produksi berupa sumber daya alam mentah",
+      "Usaha fisik dan mental yang diberikan oleh pekerja",
+      "Keahlian khusus dalam memimpin sebuah perusahaan"
+    ]
+  },
+  {
+    "q": "Apa peran dari Kewirausahaan (Entrepreneurship) dalam produksi?",
+    "a": "Kemampuan mengorganisasi faktor produksi guna mengambil risiko bisnis",
+    "wrong": [
+      "Menyediakan tenaga kerja fisik untuk mengoperasikan mesin",
+      "Menyediakan bahan baku alam yang diperlukan pabrik",
+      "Memberikan pinjaman dana tunai kepada perusahaan"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Produk Total (Total Product)?",
+    "a": "Jumlah total output yang dihasilkan dari kombinasi faktor produksi",
+    "wrong": [
+      "Output total dibagi dengan jumlah unit input yang digunakan",
+      "Tambahan output akibat menambah satu unit input tambahan",
+      "Biaya total yang dikeluarkan untuk membeli seluruh input"
+    ]
+  },
+  {
+    "q": "Bagaimana cara menghitung Produk Rata-Rata (Average Product)?",
+    "a": "Output total dibagi dengan jumlah unit input yang digunakan",
+    "wrong": [
+      "Jumlah total output yang dihasilkan dari seluruh faktor produksi",
+      "Tambahan output akibat menambah satu unit input tambahan",
+      "Biaya total dibagi dengan jumlah output yang diproduksi"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Produk Marjinal (Marginal Product)?",
+    "a": "Tambahan output akibat menambah satu unit input tambahan",
+    "wrong": [
+      "Output total dibagi dengan jumlah unit input yang digunakan",
+      "Tambahan biaya karena memproduksi satu unit tambahan",
+      "Tambahan kepuasan dari konsumsi satu unit barang"
+    ]
+  },
+  {
+    "q": "Apa inti dari The Law of Diminishing Marginal Returns?",
+    "a": "Penurunan produk marjinal saat input variabel terus ditambah",
+    "wrong": [
+      "Peningkatan kepuasan total saat konsumsi barang terus ditambah",
+      "Kenaikan biaya produksi per unit seiring bertambahnya skala pabrik",
+      "Penurunan harga jual barang saat jumlah penawaran meningkat"
+    ]
+  },
+  {
+    "q": "Apa yang ditunjukkan oleh kurva Isoquant?",
+    "a": "Kurva yang menunjukkan berbagai kombinasi input untuk menghasilkan output sama",
+    "wrong": [
+      "Garis yang menunjukkan kombinasi input dengan total biaya yang sama",
+      "Kurva kombinasi konsumsi barang yang memberikan kepuasan sama",
+      "Kurva permintaan yang patah pada pasar oligopoli"
+    ]
+  },
+  {
+    "q": "Apa yang ditunjukkan oleh garis Isocost?",
+    "a": "Garis yang menunjukkan kombinasi input dengan total biaya yang sama",
+    "wrong": [
+      "Kurva yang menunjukkan berbagai kombinasi input untuk output sama",
+      "Kurva anggaran yang dimiliki oleh seorang konsumen",
+      "Kurva biaya total rata-rata minimum perusahaan"
+    ]
+  },
+  {
+    "q": "Apa yang diukur dalam konsep Return to Scale?",
+    "a": "Tingkat perubahan output saat semua input ditingkatkan secara proporsional",
+    "wrong": [
+      "Perubahan biaya produksi saat menambah satu unit tenaga kerja",
+      "Tingkat kepekaan permintaan akibat perubahan harga barang",
+      "Besarnya keuntungan ekonomi yang diperoleh perusahaan"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Skala Ekonomis (Economies of Scale)?",
+    "a": "Penurunan biaya per unit seiring meningkatnya skala produksi",
+    "wrong": [
+      "Kenaikan biaya per unit akibat skala produksi yang terlalu besar",
+      "Penurunan produk marjinal saat input variabel ditambah",
+      "Keuntungan maksimum yang diperoleh perusahaan monopoli"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Skala Disekonomis (Diseconomies of Scale)?",
+    "a": "Kenaikan biaya per unit akibat skala produksi yang terlalu besar",
+    "wrong": [
+      "Penurunan biaya per unit seiring meningkatnya skala produksi",
+      "Kerugian yang dialami perusahaan akibat salah menetapkan harga",
+      "Penurunan kepuasan marjinal konsumen secara terus-menerus"
+    ]
+  },
+  {
+    "q": "Apa karakteristik dari struktur pasar Monopsoni?",
+    "a": "Struktur pasar dengan banyak penjual namun hanya ada satu pembeli",
+    "wrong": [
+      "Struktur pasar dengan satu penjual tunggal yang menguasai pasar",
+      "Pasar dengan banyak penjual dan beberapa pembeli besar",
+      "Pasar yang dikuasai oleh segelintir perusahaan besar saja"
+    ]
+  },
+  {
+    "q": "Apa karakteristik dari struktur pasar Oligopsoni?",
+    "a": "Struktur pasar dengan banyak penjual dan beberapa pembeli besar",
+    "wrong": [
+      "Struktur pasar dengan banyak penjual namun hanya ada satu pembeli",
+      "Pasar yang dikuasai oleh satu penjual tunggal",
+      "Pasar dengan banyak penjual dan pembeli serta produk homogen"
+    ]
+  },
+  {
+    "q": "Bagaimana posisi perusahaan dalam Persaingan Sempurna Faktor Produksi?",
+    "a": "Pasar faktor produksi di mana perusahaan adalah price taker",
+    "wrong": [
+      "Perusahaan memiliki kebebasan penuh untuk menentukan harga input",
+      "Hanya ada satu pembeli tunggal yang menguasai pasar tenaga kerja",
+      "Perusahaan bertindak sebagai penentu harga (price maker)"
+    ]
+  },
+  {
+    "q": "Bagaimana cara menghitung Laba Ekonomi (Economic Profit)?",
+    "a": "Selisih antara total pendapatan dan total biaya termasuk biaya implisit",
+    "wrong": [
+      "Selisih antara total pendapatan dan biaya eksplisit saja",
+      "Hasil kali antara harga jual dan jumlah barang yang terjual",
+      "Total pendapatan dikurangi dengan biaya tetap perusahaan"
+    ]
+  },
+  {
+    "q": "Bagaimana cara menghitung Laba Akuntansi (Accounting Profit)?",
+    "a": "Selisih antara total pendapatan dan biaya eksplisit saja",
+    "wrong": [
+      "Selisih antara total pendapatan dan total biaya termasuk biaya implisit",
+      "Pendapatan total dikurangi dengan biaya marjinal",
+      "Selisih antara harga pasar dan biaya variabel rata-rata"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Biaya Eksplisit?",
+    "a": "Pengeluaran tunai langsung untuk membeli input produksi",
+    "wrong": [
+      "Biaya kesempatan dari penggunaan sumber daya milik sendiri",
+      "Biaya yang sudah dikeluarkan dan tidak dapat dipulihkan",
+      "Biaya tetap yang tidak berubah berapapun jumlah produksi"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Biaya Implisit?",
+    "a": "Biaya kesempatan dari penggunaan sumber daya milik sendiri",
+    "wrong": [
+      "Pengeluaran tunai langsung untuk membeli input produksi di pasar",
+      "Biaya total yang dikeluarkan untuk membayar gaji karyawan",
+      "Biaya hangus yang tidak bisa ditarik kembali"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Biaya Hangus (Sunk Cost)?",
+    "a": "Biaya yang sudah dikeluarkan dan tidak dapat dipulihkan kembali",
+    "wrong": [
+      "Biaya tambahan karena memproduksi satu unit tambahan output",
+      "Biaya kesempatan dari penggunaan modal milik sendiri",
+      "Biaya variabel yang berubah seiring jumlah produksi"
+    ]
+  },
+  {
+    "q": "Bagaimana bentuk Kurva Penawaran Jangka Pendek Perusahaan Persaingan Sempurna?",
+    "a": "Bagian kurva biaya marjinal di atas titik minimum biaya variabel rata-rata",
+    "wrong": [
+      "Seluruh bagian kurva biaya total rata-rata perusahaan",
+      "Kurva yang sejajar dengan sumbu horizontal",
+      "Kurva permintaan yang memiliki kemiringan negatif"
+    ]
+  },
+  {
+    "q": "Kapan Titik Tutup Usaha (Shut-down Point) perusahaan tercapai?",
+    "a": "Kondisi saat harga di bawah biaya variabel rata-rata minimum",
+    "wrong": [
+      "Kondisi saat harga berada di atas biaya total rata-rata",
+      "Kondisi saat perusahaan memperoleh laba ekonomi positif",
+      "Kondisi saat total pendapatan sama dengan biaya tetap"
+    ]
+  },
+  {
+    "q": "Bagaimana kondisi Keseimbangan Jangka Panjang Pasar Persaingan Sempurna?",
+    "a": "Kondisi saat perusahaan hanya memperoleh laba normal (laba ekonomi nol)",
+    "wrong": [
+      "Kondisi saat perusahaan memperoleh laba super normal selamanya",
+      "Kondisi saat seluruh perusahaan mengalami kerugian besar",
+      "Kondisi saat pasar dikuasai oleh satu perusahaan monopoli"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Diskriminasi Harga Derajat Pertama?",
+    "a": "Menetapkan harga berbeda untuk setiap unit berdasarkan kesanggupan bayar konsumen",
+    "wrong": [
+      "Menetapkan harga berbeda berdasarkan jumlah pembelian grosir atau eceran",
+      "Menetapkan harga berbeda untuk kelompok konsumen berbeda seperti pelajar",
+      "Menetapkan harga tunggal yang sama untuk seluruh pembeli di pasar"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Diskriminasi Harga Derajat Kedua?",
+    "a": "Menetapkan harga berbeda berdasarkan jumlah pembelian (grosir vs eceran)",
+    "wrong": [
+      "Menetapkan harga berbeda untuk setiap individu berdasarkan kesanggupan bayar",
+      "Menetapkan harga berbeda berdasarkan kelompok umur atau status sosial",
+      "Menetapkan harga yang sama persis untuk semua jenis produk"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Diskriminasi Harga Derajat Ketiga?",
+    "a": "Menetapkan harga berbeda untuk kelompok konsumen berbeda (misal: pelajar vs umum)",
+    "wrong": [
+      "Menetapkan harga berbeda berdasarkan jumlah unit barang yang dibeli",
+      "Menetapkan harga unik bagi setiap konsumen berdasarkan penawaran",
+      "Menetapkan harga tunggal untuk seluruh pasar tanpa terkecuali"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Kartel?",
+    "a": "Kelompok perusahaan independen yang berkolusi untuk mengatur harga dan output",
+    "wrong": [
+      "Perusahaan tunggal yang menguasai seluruh pasokan di pasar",
+      "Gabungan beberapa perusahaan melalui merger secara resmi",
+      "Asosiasi konsumen yang melindungi hak-hak pembeli di pasar"
+    ]
+  },
+  {
+    "q": "Apa fokus kajian dari Teori Permainan (Game Theory)?",
+    "a": "Analisis pengambilan keputusan strategis antar pelaku ekonomi yang saling memengaruhi",
+    "wrong": [
+      "Analisis perilaku konsumen dalam memilih kombinasi barang konsumsi",
+      "Perhitungan biaya produksi minimum dalam pasar bersaing sempurna",
+      "Pengukuran tingkat inflasi dan pengangguran dalam makroekonomi"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Keseimbangan Nash (Nash Equilibrium)?",
+    "a": "Kondisi saat setiap pemain memilih strategi terbaik berdasarkan strategi pemain lain",
+    "wrong": [
+      "Kondisi saat jumlah permintaan pasar sama dengan jumlah penawaran",
+      "Kondisi saat perusahaan memperoleh keuntungan maksimum mutlak",
+      "Kondisi saat terjadi kerja sama rahasia antar perusahaan oligopoli"
+    ]
+  },
+  {
+    "q": "Apa gambaran dari kasus Dilema Tahanan (Prisoner's Dilemma)?",
+    "a": "Situasi ketika dua pihak gagal bekerja sama meski itu menguntungkan mereka",
+    "wrong": [
+      "Situasi ketika produsen sengaja menimbun barang untuk menaikkan harga",
+      "Situasi ketika konsumen terjebak dalam informasi asimetris pasar",
+      "Situasi ketika pemerintah gagal menetapkan pajak yang adil"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Pemberlakuan Harga (Price Leadership)?",
+    "a": "Praktik di mana perusahaan dominan menentukan harga yang diikuti perusahaan lain",
+    "wrong": [
+      "Penetapan harga resmi oleh pemerintah untuk melindungi konsumen",
+      "Persaingan harga secara bebas antar puluhan perusahaan kecil",
+      "Kesepakatan rahasia antar kartel untuk membagi wilayah pemasaran"
+    ]
+  },
+  {
+    "q": "Apa yang digambarkan oleh model Kurva Permintaan Patah (Kinked Demand Curve)?",
+    "a": "Model perilaku harga kaku pada pasar oligopoli",
+    "wrong": [
+      "Fluktuasi harga akibat perubahan musim pada pasar pertanian",
+      "Lonjakan permintaan barang mewah saat pendapatan masyarakat naik",
+      "Penurunan penawaran akibat kenaikan biaya bahan baku"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Kesejahteraan Ekonomi (Economic Welfare)?",
+    "a": "Jumlah total dari surplus konsumen dan surplus produsen di pasar",
+    "wrong": [
+      "Total pendapatan nasional yang dihasilkan oleh seluruh penduduk",
+      "Keuntungan bersih yang diperoleh perusahaan dari penjualan produk",
+      "Jumlah subsidi yang diberikan pemerintah kepada masyarakat"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Efisiensi X (X-inefficiency)?",
+    "a": "Ketidakefisienan operasional yang terjadi karena tidak adanya tekanan persaingan",
+    "wrong": [
+      "Kerugian akibat penerapan pajak proporsional yang terlalu tinggi",
+      "Penurunan kepuasan konsumen karena salah memilih jenis barang",
+      "Ketidakseimbangan antara nilai tukar mata uang asing"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Sewa Ekonomi (Economic Rent)?",
+    "a": "Pembayaran untuk faktor produksi melebihi jumlah minimum yang dibutuhkan",
+    "wrong": [
+      "Biaya sewa gedung kantor yang harus dibayar perusahaan tiap bulan",
+      "Keuntungan bersih dari penjualan barang di pasar monopoli",
+      "Subsidi pemerintah yang diberikan kepada sektor pertanian"
+    ]
+  },
+  {
+    "q": "Apa yang digambarkan oleh Kurva Lorenz?",
+    "a": "Grafik yang menunjukkan ketimpangan distribusi pendapatan",
+    "wrong": [
+      "Grafik hubungan antara tingkat harga dan jumlah barang diminta",
+      "Kurva kombinasi input untuk menghasilkan jumlah output sama",
+      "Kurva pertumbuhan ekonomi suatu negara dari tahun ke tahun"
+    ]
+  },
+  {
+    "q": "Apa fungsi dari Koefisien Gini?",
+    "a": "Ukuran statistik ketimpangan distribusi pendapatan berdasarkan kurva Lorenz",
+    "wrong": [
+      "Ukuran tingkat kepekaan permintaan akibat perubahan harga",
+      "Ukuran besarnya laba monopoli yang diperoleh perusahaan",
+      "Ukuran efisiensi alokatif dan produktif dalam suatu industri"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Kegagalan Pasar (Market Failure)?",
+    "a": "Kegagalan pasar bebas dalam mengalokasikan sumber daya secara efisien",
+    "wrong": [
+      "Kebangkrutan massal perusahaan akibat krisis keuangan global",
+      "Penurunan drastis daya beli masyarakat terhadap barang kebutuhan",
+      "Ketidakmampuan pemerintah dalam memungut pajak dari warga"
+    ]
+  },
+  {
+    "q": "Apa tujuan utama dari Regulasi Pemerintah dalam ekonomi mikro?",
+    "a": "Kebijakan hukum untuk mengontrol perilaku pelaku ekonomi dan mencegah monopoli",
+    "wrong": [
+      "Menghapuskan seluruh bentuk pajak yang dibebankan kepada perusahaan",
+      "Mengambil alih kepemilikan seluruh sektor swasta di dalam negeri",
+      "Menjamin setiap warga negara mendapatkan barang mewah secara gratis"
+    ]
+  },
+  {
+    "q": "Apa fungsi dari Undang-Undang Anti-Monopoli?",
+    "a": "Regulasi untuk melarang praktik bisnis curang dan persaingan tidak sehat",
+    "wrong": [
+      "Undang-undang yang melindungi hak-hak pengusaha tunggal di pasar",
+      "Peraturan yang mewajibkan perusahaan membagikan saham ke publik",
+      "Ketentuan penetapan harga minimum untuk produk pertanian"
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan Alokasi Sumber Daya?",
+    "a": "Cara masyarakat membagi sumber daya yang langka untuk berbagai keperluan",
+    "wrong": [
+      "Proses distribusi barang jadi dari pabrik ke tangan konsumen",
+      "Perhitungan total biaya produksi yang dikeluarkan perusahaan",
+      "Penentuan besarnya upah minimum bagi tenaga kerja"
+    ]
+  },
+  {
+    "q": "Apa definisi dari Biaya Peluang (Opportunity Cost)?",
+    "a": "Nilai pengorbanan saat memilih satu alternatif pilihan terbaik",
+    "wrong": [
+      "Pengeluaran tunai langsung untuk membeli bahan baku produksi",
+      "Biaya total yang harus dikeluarkan untuk mendirikan pabrik",
+      "Kerugian finansial akibat salah memperkirakan harga pasar"
+    ]
+  },
+  {
+    "q": "Apa yang ditunjukkan oleh Batas Kemungkinan Produksi (Production Possibility Frontier)?",
+    "a": "Grafik kombinasi maksimum output yang dapat diproduksi dari sumber daya yang ada",
+    "wrong": [
+      "Kurva yang menunjukkan tingkat kepuasan konsumen yang sama",
+      "Garis anggaran yang dapat dibelanjakan oleh konsumen di pasar",
+      "Kurva penawaran agregat perekonomian dalam jangka panjang"
+    ]
+  },
+  {
+    "q": "Apa yang dilakukan dalam Analisis Biaya-Manfaat (Cost-Benefit Analysis)?",
+    "a": "Metode evaluasi proyek dengan membandingkan total biaya dan total manfaat",
+    "wrong": [
+      "Perhitungan laba akuntansi perusahaan berdasarkan biaya eksplisit",
+      "Pengukuran tingkat elastisitas permintaan barang di pasar",
+      "Analisis dampak perubahan pajak terhadap surplus konsumen"
+    ]
+  },
+  {
+    "q": "Apa asumsi dasar dari Pilihan Rasional (Rational Choice)?",
+    "a": "Asumsi bahwa pelaku ekonomi selalu bertindak untuk memaksimalkan kepuasan atau keuntungan",
+    "wrong": [
+      "Asumsi bahwa konsumen selalu memilih barang dengan harga paling mahal",
+      "Asumsi bahwa produsen tidak memedulikan besarnya biaya produksi",
+      "Asumsi bahwa pasar selalu berada dalam kondisi kegagalan total"
+    ]
+  },
+  {
+    "q": "Apa fokus dari Model Keseimbangan Parsial?",
+    "a": "Analisis pasar secara terpisah tanpa memperhitungkan interaksi dengan pasar lain",
+    "wrong": [
+      "Analisis seluruh pasar dan komoditas secara simultan dalam perekonomian",
+      "Pengukuran tingkat inflasi dan pendapatan nasional secara agregat",
+      "Evaluasi kebijakan fiskal dan moneter pemerintah pusat"
+    ]
+  },
+  {
+    "q": "Apa fokus dari Model Keseimbangan Umum?",
+    "a": "Analisis seluruh pasar dan komoditas secara simultan dalam perekonomian",
+    "wrong": [
+      "Analisis satu pasar komoditas secara terpisah dari pasar lainnya",
+      "Perhitungan biaya produksi tunggal pada perusahaan bersaing sempurna",
+      "Pengamatan perilaku satu konsumen dalam memaksimalkan utilitas"
+    ]
+  }
+]

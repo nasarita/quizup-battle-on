@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Battle On</string>
+    <string name="title_activity_main">Battle On</string>
+    <string name="package_name">com.nasa.quizup</string>
+    <string name="custom_url_scheme">com.nasa.quizup</string>
+</resources>

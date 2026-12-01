@@ -1,0 +1,542 @@
+[
+  {
+    "q": "Berapa jam rata-rata kucing tidur dalam sehari?",
+    "a": "12 hingga 16 jam",
+    "wrong": [
+      "4 hingga 6 jam",
+      "8 hingga 10 jam",
+      "20 hingga 22 jam"
+    ]
+  },
+  {
+    "q": "Apa fungsi utama dari kumis (vibrissae) pada kucing?",
+    "a": "Mendeteksi perubahan aliran udara dan membantu navigasi di tempat gelap",
+    "wrong": [
+      "Sebagai alat penciuman utama",
+      "Membantu kucing mengatur suhu tubuh",
+      "Sebagai alat komunikasi suara"
+    ]
+  },
+  {
+    "q": "Mengapa kucing sering mendengkur (purr)?",
+    "a": "Bisa karena senang, stres, takut, atau sedang menyembuhkan diri",
+    "wrong": [
+      "Hanya saat kucing merasa lapar",
+      "Tanda bahwa kucing sedang marah besar",
+      "Sebagai sinyal untuk menyerang mangsa"
+    ]
+  },
+  {
+    "q": "Berapa banyak jari kaki yang dimiliki oleh kucing normal pada umumnya?",
+    "a": "18 jari (5 di depan, 4 di belakang)",
+    "wrong": [
+      "16 jari (4 di depan, 4 di belakang)",
+      "20 jari (5 di depan, 5 di belakang)",
+      "14 jari (4 di depan, 3 di belakang)"
+    ]
+  },
+  {
+    "q": "Apa keunikan dari pola hidung (nose print) pada setiap kucing?",
+    "a": "Unik dan berbeda pada setiap individu, seperti sidik jari manusia",
+    "wrong": [
+      "Selalu berwarna merah muda pada semua jenis kucing",
+      "Dapat berubah warna seiring bertambahnya usia",
+      "Sama persis pada kucing yang bersaudara kandung"
+    ]
+  },
+  {
+    "q": "Indra apa yang paling dominan dan tajam pada kucing saat malam hari?",
+    "a": "Penglihatan (mampu melihat dalam cahaya minim)",
+    "wrong": [
+      "Pendengaran saja tanpa penglihatan",
+      "Pengecap rasa manis yang sangat kuat",
+      "Perasa sentuhan pada seluruh tubuh"
+    ]
+  },
+  {
+    "q": "Mengapa kucing domestik jarang bisa merasakan rasa manis?",
+    "a": "Karena mereka mengalami mutasi genetik pada reseptor rasa manisnya",
+    "wrong": [
+      "Karena mereka sangat membenci rasa gula",
+      "Karena lidah mereka tidak memiliki saraf pengecap sama sekali",
+      "Karena lambung mereka tidak bisa mencerna karbohidrat"
+    ]
+  },
+  {
+    "q": "Apa nama ilmiah dari kucing domestik modern?",
+    "a": "Felis catus",
+    "wrong": [
+      "Panthera leo",
+      "Canis lupus",
+      "Acinonyx jubatus"
+    ]
+  },
+  {
+    "q": "Bagaimana cara kucing biasanya mendarat dengan aman dari ketinggian (Righting reflex)?",
+    "a": "Menggunakan mata dan organ keseimbangan di telinga dalam untuk memutar tubuh di udara",
+    "wrong": [
+      "Mengembangkan bulu agar seperti parasut",
+      "Mengepakkan ekornya dengan sangat kencang",
+      "Mendarat dengan kepala terlebih dahulu"
+    ]
+  },
+  {
+    "q": "Berapa lama rata-rata masa kehamilan (gestasi) pada seekor kucing?",
+    "a": "Sekitar 58 hingga 67 hari (kurang lebih 2 bulan)",
+    "wrong": [
+      "Sekitar 30 hari (1 bulan)",
+      "Sekitar 120 hari (4 bulan)",
+      "Sekitar 9 bulan seperti manusia"
+    ]
+  },
+  {
+    "q": "Apa alasan utama kucing sering menguleni (kneading / 'memijat') permukaan empuk atau tubuh pemiliknya?",
+    "a": "Perilaku sisa dari masa kecil saat menyusu untuk merangsang aliran susu induknya",
+    "wrong": [
+      "Sebagai tanda bahwa mereka ingin segera buang air besar",
+      "Untuk menajamkan kuku depan mereka pada benda lembut",
+      "Karena mereka sedang merasa sangat ketakutan"
+    ]
+  },
+  {
+    "q": "Mengapa kucing sering membawa 'hadiah' berupa tikus atau serangga tangkapan ke hadapan pemiliknya?",
+    "a": "Mereka menganggap pemiliknya sebagai bagian koloni atau anak yang perlu diajari cara berburu",
+    "wrong": [
+      "Karena mereka ingin pemiliknya memakan makanan tersebut sendirian",
+      "Sebagai bentuk protes karena makanannya kurang enak",
+      "Untuk membuang barang kotor di dekat manusia"
+    ]
+  },
+  {
+    "q": "Apa fungsi organ vomeronasal (organ Jacobson) yang terletak di langit-langit mulut kucing?",
+    "a": "Membantu mereka 'mencicipi' aroma atau feromon di udara dengan cara sedikit membuka mulut",
+    "wrong": [
+      "Berfungsi sebagai paru-paru cadangan saat berlari cepat",
+      "Membantu kucing menghasilkan suara mendesis yang keras",
+      "Mengontrol suhu tubuh saat cuaca sedang panas"
+    ]
+  },
+  {
+    "q": "Berapa banyak otot yang mengontrol pergerakan telinga luar seekor kucing?",
+    "a": "Lebih dari 30 otot",
+    "wrong": [
+      "Hanya 2 otot utama",
+      "Tepat 10 otot",
+      "Tidak ada otot sama sekali"
+    ]
+  },
+  {
+    "q": "Berapa derajat rotasi maksimal yang bisa dilakukan oleh telinga kucing untuk mendengarkan sumber suara?",
+    "a": "Hingga 180 derajat",
+    "wrong": [
+      "Hanya 45 derajat",
+      "Hingga 360 derajat penuh",
+      "Maksimal 90 derajat"
+    ]
+  },
+  {
+    "q": "Apa julukan ilmiah untuk kondisi kucing yang terlahir dengan jari kaki tambahan (polidaktili)?",
+    "a": "Kucing Hemingway",
+    "wrong": [
+      "Kucing Siamese",
+      "Kucing Sphynx",
+      "Kucing Maine Coon"
+    ]
+  },
+  {
+    "q": "Mengapa kucing tidak bisa merasakan rasa asin dengan baik?",
+    "a": "Karena pola makan alami mereka sebagai karnivora sudah mengandung cukup garam dari daging mangsa",
+    "wrong": [
+      "Karena mereka mengalami alergi berat terhadap garam dapur",
+      "Karena lidah mereka dirancang khusus untuk memakan buah-buahan",
+      "Karena air liur mereka bersifat basa"
+    ]
+  },
+  {
+    "q": "Apa warna mata yang paling sering dimiliki oleh kucing putih yang terlahir dengan tuli total?",
+    "a": "Mata biru (atau warna mata yang berbeda sebelah/heterochromia)",
+    "wrong": [
+      "Mata hijau zamrud terang",
+      "Mata kuning keemasan",
+      "Mata hitam legam"
+    ]
+  },
+  {
+    "q": "Mengapa kucing menghabiskan sebagian besar waktu terjaganya untuk merawat dan menjilat bulunya (grooming)?",
+    "a": "Untuk menjaga kebersihan, mengatur suhu tubuh, dan menghasilkan vitamin D dari bulunya",
+    "wrong": [
+      "Karena mereka sangat terobsesi dengan penampilan fisik",
+      "Untuk menghilangkan kutu secara instan dalam 5 menit",
+      "Agar bulu mereka tidak rontok sama sekali"
+    ]
+  },
+  {
+    "q": "Apa nama kelenjar aroma yang terletak di pipi kucing dan sering digesekkan pada benda atau manusia?",
+    "a": "Kelenjar sebasea (facial glands) untuk menandai wilayah/kepemilikan",
+    "wrong": [
+      "Kelenjar keringat utama seperti pada manusia",
+      "Kelenjar ludah penghasil racun",
+      "Kelenjar air mata khusus"
+    ]
+  },
+  {
+    "q": "Bagaimana cara kucing mendeteksi getaran gempa bumi atau bahaya alam sebelum manusia mengetahuinya?",
+    "a": "Melalui bantalan kaki (paw pads) yang sangat sensitif terhadap getaran di tanah",
+    "wrong": [
+      "Melalui antena tersembunyi di ekor mereka",
+      "Melalui penciuman terhadap awan hujan",
+      "Karena indra penglihatan mereka bisa melihat masa depan"
+    ]
+  },
+  {
+    "q": "Apa fakta unik tentang keringat pada kucing?",
+    "a": "Mereka hanya berkeringat melalui bantalan kaki (paw pads) dan hidung mereka",
+    "wrong": [
+      "Mereka berkeringat di sekujur tubuh seperti manusia",
+      "Mereka sama sekali tidak bisa berkeringat dalam kondisi apapun",
+      "Mereka mengeluarkan keringat melalui ujung ekor"
+    ]
+  },
+  {
+    "q": "Berapa kecepatan lari maksimum yang bisa dicapai oleh kucing domestik dalam jarak pendek?",
+    "a": "Sekitar 48 kilometer per jam",
+    "wrong": [
+      "Sekitar 10 kilometer per jam",
+      "Sekitar 80 kilometer per jam",
+      "Sekitar 120 kilometer per jam"
+    ]
+  },
+  {
+    "q": "Mengapa kucing sangat menyukai kotak kardus kosong?",
+    "a": "Karena memberikan rasa aman, hangat, dan mengurangi tingkat stres mereka",
+    "wrong": [
+      "Karena warna cokelat kardus mirip dengan warna induknya",
+      "Karena kardus bisa dimakan sebagai suplemen serat",
+      "Karena mereka mengira kardus adalah sarang burung"
+    ]
+  },
+  {
+    "q": "Apa nama ras kucing terbesar di dunia yang terkenal berukuran tubuh panjang dan berbulu lebat?",
+    "a": "Maine Coon",
+    "wrong": [
+      "Munchkin",
+      "Singapura",
+      "Cornish Rex"
+    ]
+  },
+  {
+    "q": "Apa ciri khas utama dari ras kucing Munchkin?",
+    "a": "Memiliki kaki yang sangat pendek akibat mutasi genetik alami",
+    "wrong": [
+      "Tidak memiliki bulu sama sekali di sekujur tubuhnya",
+      "Memiliki ekor yang sangat panjang seperti lemur",
+      "Telinganya melipat ke arah depan kepala"
+    ]
+  },
+  {
+    "q": "Bagaimana cara kucing menggunakan ekornya saat berkomunikasi atau berjalan?",
+    "a": "Sebagai alat keseimbangan utama dan indikator suasana hati (mood)",
+    "wrong": [
+      "Sebagai senjata utama untuk melawan musuh besar",
+      "Untuk menarik perhatian mangsa dari jarak jauh",
+      "Sebagai alat penunjuk arah mata angin"
+    ]
+  },
+  {
+    "q": "Mengapa kucing sering terlihat menatap ke dinding kosong atau tempat yang seolah-olah tidak ada apa-apa?",
+    "a": "Karena pendengaran mereka sangat tajam sehingga bisa mendengar suara di dalam dinding (seperti tikus atau pipa)",
+    "wrong": [
+      "Karena kucing bisa melihat hantu atau makhluk gaib",
+      "Karena mata mereka mengalami gangguan fokus mendadak",
+      "Karena mereka sedang menghafal posisi cat dinding"
+    ]
+  },
+  {
+    "q": "Apa penyebab utama bau napas kucing biasanya tidak sedap (halitosis)?",
+    "a": "Penumpukan plak gigi, karang gigi, atau masalah pencernaan",
+    "wrong": [
+      "Karena mereka gemar memakan permen karet",
+      "Karena air liur kucing mengandung zat belerang alami",
+      "Sebagai cara alami untuk mengusir predator"
+    ]
+  },
+  {
+    "q": "Berapa jumlah gigi tetap (dewasa) yang dimiliki oleh seekor kucing dewasa normal?",
+    "a": "30 buah gigi",
+    "wrong": [
+      "20 buah gigi",
+      "38 buah gigi",
+      "42 buah gigi"
+    ]
+  },
+  {
+    "q": "Apa fungsi dari gigi taring kucing yang panjang dan tajam?",
+    "a": "Untuk mencengkeram dan membunuh mangsa dengan cepat",
+    "wrong": [
+      "Untuk mengunyah biji-bijian dan rumput keras",
+      "Untuk memotong rumput di halaman rumah",
+      "Sebagai alat pertahanan saat tersenyum"
+    ]
+  },
+  {
+    "q": "Mengapa anak kucing yang baru lahir terlahir dalam keadaan mata tertutup?",
+    "a": "Karena mata dan sistem penglihatan mereka belum berkembang sempurna saat lahir",
+    "wrong": [
+      "Agar mereka tidak kaget melihat dunia luar",
+      "Karena mereka takut terkena sinar matahari pagi",
+      "Sebagai pelindung dari debu saat di dalam rahim"
+    ]
+  },
+  {
+    "q": "Pada usia berapa minggu mata anak kucing biasanya mulai terbuka penuh?",
+    "a": "Sekitar usia 7 hingga 14 hari",
+    "wrong": [
+      "Langsung terbuka pada hari pertama lahir",
+      "Baru terbuka saat usia 2 bulan",
+      "Baru terbuka saat usia 6 bulan"
+    ]
+  },
+  {
+    "q": "Apa warna asli mata seluruh anak kucing yang baru lahir sebelum berubah warna permanen?",
+    "a": "Kebanyakan berwarna biru keabu-abuan",
+    "wrong": [
+      "Langsung berwarna kuning terang",
+      "Berwarna merah menyala",
+      "Berwarna hijau tua"
+    ]
+  },
+  {
+    "q": "Mengapa kucing bisa masuk ke dalam celah atau lubang yang sangat sempit?",
+    "a": "Karena mereka tidak memiliki tulang selangka (clavicle) yang kaku seperti manusia",
+    "wrong": [
+      "Karena tulang rusuk mereka bisa dilepas pasang",
+      "Karena tubuh mereka tidak memiliki tulang sama sekali",
+      "Karena mereka bisa mengempiskan perutnya secara ekstrem"
+    ]
+  },
+  {
+    "q": "Apa nama ilmiah untuk nenek moyang liar dari kucing domestik modern?",
+    "a": "Felis lybica (Kucing liar Afrika)",
+    "wrong": [
+      "Panthera tigris",
+      "Prionailurus bengalensis",
+      "Neofelis nebulosa"
+    ]
+  },
+  {
+    "q": "Di peradaban manakah kucing pertama kali didomestikasi oleh manusia ribuan tahun lalu?",
+    "a": "Mesir Kuno dan Timur Dekat",
+    "wrong": [
+      "Amerika Serikat bagian utara",
+      "Eropa Utara pada abad pertengahan",
+      "Jepang pada era modern"
+    ]
+  },
+  {
+    "q": "Apa status kucing dalam mitologi Mesir Kuno?",
+    "a": "Dianggap sebagai hewan suci dan dikaitkan dengan dewi Bastet",
+    "wrong": [
+      "Dianggap sebagai pembawa sial yang harus dihindari",
+      "Dijadikan sebagai hewan pengangkut barang berat",
+      "Dilarang dipelihara di dalam lingkungan istana"
+    ]
+  },
+  {
+    "q": "Mengapa kucing sering tidur dengan posisi melingkar seperti bola?",
+    "a": "Untuk menjaga kehangatan tubuh dan melindungi organ vital di perut",
+    "wrong": [
+      "Agar mereka bisa berlari lebih kencang saat tidur",
+      "Karena posisi tersebut membuat otot mereka tegang",
+      "Sebagai tanda bahwa mereka sedang merasa gerah"
+    ]
+  },
+  {
+    "q": "Apa arti gerakan ekor kucing yang dikibaskan dengan cepat ke kiri dan ke kanan secara kaku?",
+    "a": "Menandakan rasa kesal, marah, atau peringatan agar tidak diganggu",
+    "wrong": [
+      "Menandakan bahwa kucing sedang merasa sangat gembira",
+      "Menunjukkan rasa ingin bermain bersama pemiliknya",
+      "Tanda bahwa kucing sedang kehausan"
+    ]
+  },
+  {
+    "q": "Apa arti ketika kucing mendadak menaikkan ekornya tinggi-tinggi dengan ujung sedikit melengkung seperti tanda tanya?",
+    "a": "Menandakan suasana hati yang ramah, senang, dan siap menyapa",
+    "wrong": [
+      "Menandakan bahwa kucing sedang bersiap menyerang",
+      "Tanda bahwa kucing sedang merasa ketakutan",
+      "Menunjukkan rasa sakit di bagian punggung"
+    ]
+  },
+  {
+    "q": "Mengapa sebagian kucing sangat menyukai tanaman catnip (nepetalactone)?",
+    "a": "Karena aromanya memicu respons euforia dan rasa senang pada sistem saraf mereka",
+    "wrong": [
+      "Karena tanaman tersebut bisa menyembuhkan luka luar",
+      "Karena rasa catnip sangat manis di lidah mereka",
+      "Karena catnip adalah sumber protein utama kucing"
+    ]
+  },
+  {
+    "q": "Apakah semua kucing bisa merasakan efek euforia dari tanaman catnip?",
+    "a": "Tidak, sifat ketertarikan pada catnip bersifat turun-temurun (genetik) dan hanya memengaruhi sekitar 50-80% kucing",
+    "wrong": [
+      "Ya, seluruh kucing di dunia pasti menyukai catnip",
+      "Tidak, hanya kucing jantan saja yang bisa merasakannya",
+      "Ya, asalkan kucing tersebut sudah berusia di atas 5 tahun"
+    ]
+  },
+  {
+    "q": "Pada usia berapa anak kucing mulai merespons efek dari tanaman catnip?",
+    "a": "Biasanya baru merespons setelah berusia di atas 3 hingga 6 bulan",
+    "wrong": [
+      "Sejak hari pertama lahir di dunia",
+      "Hanya saat mereka sudah berusia tua (senior)",
+      "Anak kucing tidak pernah bisa merespons catnip"
+    ]
+  },
+  {
+    "q": "Apa nama ras kucing yang terkenal tidak memiliki bulu sama sekali?",
+    "a": "Sphynx",
+    "wrong": [
+      "Persia",
+      "Ragdoll",
+      "British Shorthair"
+    ]
+  },
+  {
+    "q": "Bagaimana cara merawat kulit kucing Sphynx karena ketiadaan bulu pelindung?",
+    "a": "Harus sering dimandikan secara berkala karena minyak tubuhnya menumpuk di kulit",
+    "wrong": [
+      "Harus dijemur di bawah terik matahari langsung setiap hari",
+      "Tidak boleh terkena air sama sekali seumur hidupnya",
+      "Harus diberikan bedak bayi di seluruh tubuhnya"
+    ]
+  },
+  {
+    "q": "Apa ciri khas dari ras kucing Ragdoll?",
+    "a": "Tubuhnya lemas dan lemas seperti 'boneka kain' saat digendong oleh manusia",
+    "wrong": [
+      "Memiliki bulu keriting pendek seperti domba",
+      "Sangat agresif dan tidak suka dipegang manusia",
+      "Memiliki ukuran tubuh sekecil tikus dewasa"
+    ]
+  },
+  {
+    "q": "Apa warna mata standar yang wajib dimiliki oleh ras kucing Birman murni?",
+    "a": "Biru safir yang pekat",
+    "wrong": [
+      "Merah menyala",
+      "Kuning keemasan",
+      "Hitam legam"
+    ]
+  },
+  {
+    "q": "Mengapa lidah kucing terasa sangat kasar saat menjilat kulit manusia?",
+    "a": "Karena permukaannya dipenuhi oleh duri-duri kecil dari zat tanduk (papillae) yang menghadap ke belakang",
+    "wrong": [
+      "Karena lidah mereka dilapisi oleh pasir halus",
+      "Karena lidah mereka mengalami infeksi jamur",
+      "Karena mereka memiliki gigi kecil di atas lidahnya"
+    ]
+  },
+  {
+    "q": "Apa fungsi utama dari papillae (duri kecil) di lidah kucing?",
+    "a": "Berfungsi seperti sisir untuk merapikan bulu dan membantu melepaskan daging dari tulang mangsa",
+    "wrong": [
+      "Untuk membantu kucing berbicara kepada sesamanya",
+      "Sebagai alat pertahanan diri dari sengatan lebah",
+      "Untuk menyerap air minum secara langsung"
+    ]
+  },
+  {
+    "q": "Berapa frekuensi dengkuran (purr) rata-rata kucing yang diyakini memiliki efek terapi penyembuhan?",
+    "a": "Sekitar 25 hingga 150 Hz",
+    "wrong": [
+      "Sekitar 1000 hingga 5000 Hz",
+      "Sekitar 1 hingga 5 Hz",
+      "Tidak menghasilkan frekuensi gelombang sama sekali"
+    ]
+  },
+  {
+    "q": "Apa nama ilmiah untuk ras kucing hutan Norwegia?",
+    "a": "Norwegian Forest Cat",
+    "wrong": [
+      "Siberian Husky Cat",
+      "Alaskan Malamute Cat",
+      "Arctic White Cat"
+    ]
+  },
+  {
+    "q": "Apa adaptasi fisik utama kucing hutan Norwegia untuk bertahan di musim dingin ekstrem?",
+    "a": "Memiliki bulu ganda (double coat) yang tahan air dan sangat tebal",
+    "wrong": [
+      "Melakukan hibernasi total selama berbulan-bulan",
+      "Mengubah warna bulunya menjadi putih bersih saat salju turun",
+      "Memiliki lapisan lemak tebal seperti anjing laut"
+    ]
+  },
+  {
+    "q": "Berapa lama rata-rata rentang hidup (lifespan) seekor kucing domestik rumahan yang dirawat dengan baik?",
+    "a": "12 hingga 15 tahun (bahkan bisa lebih)",
+    "wrong": [
+      "Hanya 2 hingga 4 tahun",
+      "Maksimal 6 tahun",
+      "Hingga 50 tahun seperti kura-kura"
+    ]
+  },
+  {
+    "q": "Siapa nama rekor kucing tertua di dunia yang tercatat dalam Guinness World Records (Creme Puff)?",
+    "a": "Hidup hingga usia 38 tahun 3 hari",
+    "wrong": [
+      "Hidup hingga usia 15 tahun",
+      "Hidup hingga usia 20 tahun",
+      "Hidup hingga usia 50 tahun"
+    ]
+  },
+  {
+    "q": "Mengapa kucing sering menaikkan bokongnya saat bagian pangkal ekornya dielus oleh manusia?",
+    "a": "Karena area tersebut (terutama dekat pangkal ekor) penuh dengan ujung saraf sensitif yang memicu rasa nikmat",
+    "wrong": [
+      "Karena mereka merasa kesakitan dan ingin segera kabur",
+      "Sebagai tanda bahwa mereka ingin berkelahi",
+      "Karena mereka sedang mengalami kram otot perut"
+    ]
+  },
+  {
+    "q": "Apa alasan ilmiah mengapa kucing menyukai air keran yang mengalir dibanding air diam di mangkok?",
+    "a": "Di alam liar, air mengalir dianggap lebih bersih dan segar daripada air tergenang yang berisiko ada bakteri",
+    "wrong": [
+      "Karena suara air keran mirip suara musik klasik",
+      "Karena bulu mereka tidak akan basah jika minum air keran",
+      "Karena suhu air keran selalu mendidih panas"
+    ]
+  },
+  {
+    "q": "Apa nama kondisi medis ketika kucing jantan kesulitan atau tidak bisa buang air kecil?",
+    "a": "Feline Lower Urinary Tract Disease (FLUTD) atau sumbu kemih",
+    "wrong": [
+      "Feline Diabetes Melitus",
+      "Feline Asthma Bronchiale",
+      "Feline Panleukopenia Virus"
+    ]
+  },
+  {
+    "q": "Mengapa cokelat sangat beracun bagi kucing?",
+    "a": "Karena mengandung zat teobromin dan kafein yang tidak bisa dimetabolisme oleh tubuh mereka",
+    "wrong": [
+      "Karena kandungan gula murninya membuat gigi kucing langsung copot",
+      "Karena cokelat memiliki aroma yang dibenci oleh penciuman kucing",
+      "Karena kandungan susu di dalam cokelat membuat kucing lumpuh"
+    ]
+  },
+  {
+    "q": "Bagaimana cara kucing menunjukkan rasa percaya penuh (trust) kepada pemiliknya melalui mata?",
+    "a": "Dengan cara mengejapkan mata perlahan (slow blink) saat menatap pemiliknya",
+    "wrong": [
+      "Dengan cara menatap tajam tanpa berkedip selama 1 jam",
+      "Dengan cara memejamkan mata rapat-rapat saat didekati",
+      "Dengan cara membelalakkan mata lebar-lebar"
+    ]
+  }
+]

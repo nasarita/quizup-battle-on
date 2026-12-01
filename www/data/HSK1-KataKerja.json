@@ -1,0 +1,918 @@
+[
+  {
+    "q": "Apa arti dari kata 'ài' (爱)?",
+    "a": "Mencintai / Suka",
+    "wrong": [
+      "Membenci",
+      "Melihat",
+      "Mendengar"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '工作' (gōngzuò)?",
+    "a": "Bekerja",
+    "wrong": [
+      "Belajar",
+      "Istirahat",
+      "Tidur"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '吃' (chī)?",
+    "a": "Makan",
+    "wrong": [
+      "Minum",
+      "Tidur",
+      "Melihat"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '喝' (hē)?",
+    "a": "Minum",
+    "wrong": [
+      "Makan",
+      "Membaca",
+      "Menulis"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '睡觉' (shuìjiào)?",
+    "a": "Tidur",
+    "wrong": [
+      "Bangun",
+      "Berjalan",
+      "Berlari"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '看' (kàn)?",
+    "a": "Melihat / Membaca",
+    "wrong": [
+      "Mendengar",
+      "Berbicara",
+      "Mencium"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '听' (tīng)?",
+    "a": "Mendengar",
+    "wrong": [
+      "Melihat",
+      "Menyentuh",
+      "Merasakan"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '说话' (shuōhuà)?",
+    "a": "Berbicara",
+    "wrong": [
+      "Diam",
+      "Menulis",
+      "Mendengar"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '读' (dú)?",
+    "a": "Membaca",
+    "wrong": [
+      "Menulis",
+      "Mendengar",
+      "Melihat"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '写' (xiě)?",
+    "a": "Menulis",
+    "wrong": [
+      "Membaca",
+      "Menggambar",
+      "Menghapus"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '买' (mǎi)?",
+    "a": "Membeli",
+    "wrong": [
+      "Menjual",
+      "Meminta",
+      "Memberi"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '卖' (mài)?",
+    "a": "Menjual",
+    "wrong": [
+      "Membeli",
+      "Menyimpan",
+      "Membuang"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '做' (zuò)?",
+    "a": "Mengerjakan / Membuat",
+    "wrong": [
+      "Menghancurkan",
+      "Merusak",
+      "Melihat"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '喜欢' (xǐhuan)?",
+    "a": "Menyukai",
+    "wrong": [
+      "Membenci",
+      "Menolak",
+      "Menghindari"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '住' (zhù)?",
+    "a": "Tinggal / Bertempat",
+    "wrong": [
+      "Pergi",
+      "Datang",
+      "Lewat"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '来' (lái)?",
+    "a": "Datang",
+    "wrong": [
+      "Pergi",
+      "Pulang",
+      "Lari"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '去' (qù)?",
+    "a": "Pergi",
+    "wrong": [
+      "Datang",
+      "Tinggal",
+      "Duduk"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '回' (huí)?",
+    "a": "Kembali / Pulang",
+    "wrong": [
+      "Pergi",
+      "Datang",
+      "Masuk"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '开始' (kāishi)?",
+    "a": "Mulai",
+    "wrong": [
+      "Selesai",
+      "Berhenti",
+      "Jeda"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '介绍' (jièshào)?",
+    "a": "Memperkenalkan",
+    "wrong": [
+      "Menyembunyikan",
+      "Menutup",
+      "Melupakan"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '学习' (xuéxí)?",
+    "a": "Belajar",
+    "wrong": [
+      "Mengajar",
+      "Bermain",
+      "Bekerja"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '见' (jiàn)?",
+    "a": "Bertemu",
+    "wrong": [
+      "Berpisah",
+      "Menghindar",
+      "Pergi"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '知道' (zhīdào)?",
+    "a": "Mengetahui",
+    "wrong": [
+      "Lupa",
+      "Bingung",
+      "Mencari"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '想' (xiǎng)?",
+    "a": "Ingin / Berpikir",
+    "wrong": [
+      "Tidak mau",
+      "Lupa",
+      "Tidur"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '要' (yào)?",
+    "a": "Ingin / Harus",
+    "wrong": [
+      "Tidak mau",
+      "Menolak",
+      "Memberi"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '能' (néng)?",
+    "a": "Dapat / Bisa",
+    "wrong": [
+      "Tidak bisa",
+      "Gagal",
+      "Menolak"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '会' (huì)?",
+    "a": "Bisa / Mahir",
+    "wrong": [
+      "Tidak bisa",
+      "Lupa",
+      "Belajar"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '给' (gěi)?",
+    "a": "Memberi",
+    "wrong": [
+      "Menerima",
+      "Mengambil",
+      "Meminta"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '打' (dǎ)?",
+    "a": "Memukul / Bermain (bola)",
+    "wrong": [
+      "Membelai",
+      "Memeluk",
+      "Menolak"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '走' (zǒu)?",
+    "a": "Berjalan / Pergi",
+    "wrong": [
+      "Berdiri",
+      "Duduk",
+      "Tidur"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '跑' (pǎo)?",
+    "a": "Berlari",
+    "wrong": [
+      "Berjalan",
+      "Duduk",
+      "Tidur"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '看见' (kànjian)?",
+    "a": "Melihat / Menemukan",
+    "wrong": [
+      "Mendengar",
+      "Kehilangan",
+      "Mencari"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '问' (wèn)?",
+    "a": "Bertanya",
+    "wrong": [
+      "Menjawab",
+      "Diam",
+      "Mendengar"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '回答' (huídá)?",
+    "a": "Menjawab",
+    "wrong": [
+      "Bertanya",
+      "Diam",
+      "Menolak"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '听见' (tīngjiàn)?",
+    "a": "Mendengar",
+    "wrong": [
+      "Melihat",
+      "Membaca",
+      "Mengabaikan"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '坐' (zuò)?",
+    "a": "Duduk",
+    "wrong": [
+      "Berdiri",
+      "Tidur",
+      "Berjalan"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '站' (zhàn)?",
+    "a": "Berdiri",
+    "wrong": [
+      "Duduk",
+      "Tidur",
+      "Berbaring"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '开' (kāi)?",
+    "a": "Membuka / Menyetir",
+    "wrong": [
+      "Menutup",
+      "Mengunci",
+      "Berhenti"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '关' (guān)?",
+    "a": "Menutup",
+    "wrong": [
+      "Membuka",
+      "Menyalakan",
+      "Memulai"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '飞' (fēi)?",
+    "a": "Terbang",
+    "wrong": [
+      "Berjalan",
+      "Berenang",
+      "Merayap"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '游' (yóu)?",
+    "a": "Berenang",
+    "wrong": [
+      "Terbang",
+      "Berlari",
+      "Berjalan"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '玩' (wán)?",
+    "a": "Bermain",
+    "wrong": [
+      "Bekerja",
+      "Belajar",
+      "Tidur"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '找' (zhǎo)?",
+    "a": "Mencari",
+    "wrong": [
+      "Menemukan",
+      "Kehilangan",
+      "Menyimpan"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '等' (děng)?",
+    "a": "Menunggu",
+    "wrong": [
+      "Pergi",
+      "Berjalan",
+      "Lari"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '用' (yòng)?",
+    "a": "Menggunakan",
+    "wrong": [
+      "Membuang",
+      "Menyimpan",
+      "Merusak"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '好好' (hǎohǎo)?",
+    "a": "Baik-baik",
+    "wrong": [
+      "Buruk",
+      "Kasar",
+      "Lambat"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '帮助' (bāngzhù)?",
+    "a": "Membantu",
+    "wrong": [
+      "Mengganggu",
+      "Menghindari",
+      "Merusak"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '变' (biàn)?",
+    "a": "Berubah",
+    "wrong": [
+      "Tetap",
+      "Diam",
+      "Diam saja"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '动' (dòng)?",
+    "a": "Bergerak",
+    "wrong": [
+      "Diam",
+      "Berhenti",
+      "Duduk"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '投' (tóu)?",
+    "a": "Melempar",
+    "wrong": [
+      "Menangkap",
+      "Memegang",
+      "Membawa"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '办' (bàn)?",
+    "a": "Mengurus / Melakukan",
+    "wrong": [
+      "Membiarkan",
+      "Merusak",
+      "Menolak"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '划' (huá)?",
+    "a": "Mendayung",
+    "wrong": [
+      "Berenang",
+      "Terbang",
+      "Menyelam"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '出' (chū)?",
+    "a": "Keluar",
+    "wrong": [
+      "Masuk",
+      "Tinggal",
+      "Diam"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '入' (rù)?",
+    "a": "Masuk",
+    "wrong": [
+      "Keluar",
+      "Pergi",
+      "Pulang"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '讲' (jiǎng)?",
+    "a": "Berbicara / Menceritakan",
+    "wrong": [
+      "Diam",
+      "Mendengar",
+      "Menulis"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '听' (tīng)?",
+    "a": "Mendengarkan",
+    "wrong": [
+      "Melihat",
+      "Berbicara",
+      "Membaca"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '准' (zhǔn)?",
+    "a": "Mengizinkan",
+    "wrong": [
+      "Melarang",
+      "Menolak",
+      "Mencegah"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '保' (bǎo)?",
+    "a": "Menjaga / Melindungi",
+    "wrong": [
+      "Merusak",
+      "Menghancurkan",
+      "Membiarkan"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '生' (shēng)?",
+    "a": "Lahir / Hidup",
+    "wrong": [
+      "Mati",
+      "Tidur",
+      "Diam"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '死' (sǐ)?",
+    "a": "Mati",
+    "wrong": [
+      "Hidup",
+      "Lahir",
+      "Tumbuh"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '从' (cóng)?",
+    "a": "Dari",
+    "wrong": [
+      "Ke",
+      "Di",
+      "Pada"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '到' (dào)?",
+    "a": "Tiba / Sampai",
+    "wrong": [
+      "Pergi",
+      "Berangkat",
+      "Pulang"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '过' (guò)?",
+    "a": "Melewati / Merayakan",
+    "wrong": [
+      "Berhenti",
+      "Diam",
+      "Tinggal"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '在' (zài)?",
+    "a": "Berada",
+    "wrong": [
+      "Pergi",
+      "Hilang",
+      "Datang"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '使' (shǐ)?",
+    "a": "Membuat / Menyebabkan",
+    "wrong": [
+      "Mencegah",
+      "Menahan",
+      "Membiarkan"
+    ]
+  },
+  {
+    "q": "Apa arti dari kata '爱' (ài)?",
+    "a": "Mencintai / Suka",
+    "wrong": ["Membenci", "Melihat", "Mendengar"]
+  },
+  {
+    "q": "Apa arti dari kata '工作' (gōngzuò)?",
+    "a": "Bekerja",
+    "wrong": ["Belajar", "Istirahat", "Tidur"]
+  },
+  {
+    "q": "Apa arti dari kata '吃' (chī)?",
+    "a": "Makan",
+    "wrong": ["Minum", "Tidur", "Melihat"]
+  },
+  {
+    "q": "Apa arti dari kata '喝' (hē)?",
+    "a": "Minum",
+    "wrong": ["Makan", "Membaca", "Menulis"]
+  },
+  {
+    "q": "Apa arti dari kata '睡觉' (shuìjiào)?",
+    "a": "Tidur",
+    "wrong": ["Bangun", "Berjalan", "Berlari"]
+  },
+  {
+    "q": "Apa arti dari kata '看' (kàn)?",
+    "a": "Melihat / Membaca",
+    "wrong": ["Mendengar", "Berbicara", "Mencium"]
+  },
+  {
+    "q": "Apa arti dari kata '听' (tīng)?",
+    "a": "Mendengar",
+    "wrong": ["Melihat", "Menyentuh", "Merasakan"]
+  },
+  {
+    "q": "Apa arti dari kata '说话' (shuōhuà)?",
+    "a": "Berbicara",
+    "wrong": ["Diam", "Menulis", "Mendengar"]
+  },
+  {
+    "q": "Apa arti dari kata '读' (dú)?",
+    "a": "Membaca",
+    "wrong": ["Menulis", "Mendengar", "Melihat"]
+  },
+  {
+    "q": "Apa arti dari kata '写' (xiě)?",
+    "a": "Menulis",
+    "wrong": ["Membaca", "Menggambar", "Menghapus"]
+  },
+  {
+    "q": "Apa arti dari kata '买' (mǎi)?",
+    "a": "Membeli",
+    "wrong": ["Menjual", "Meminta", "Memberi"]
+  },
+  {
+    "q": "Apa arti dari kata '卖' (mài)?",
+    "a": "Menjual",
+    "wrong": ["Membeli", "Menyimpan", "Membuang"]
+  },
+  {
+    "q": "Apa arti dari kata '做' (zuò)?",
+    "a": "Mengerjakan / Membuat",
+    "wrong": ["Menghancurkan", "Merusak", "Melihat"]
+  },
+  {
+    "q": "Apa arti dari kata '喜欢' (xǐhuan)?",
+    "a": "Menyukai",
+    "wrong": ["Membenci", "Menolak", "Menghindari"]
+  },
+  {
+    "q": "Apa arti dari kata '住' (zhù)?",
+    "a": "Tinggal / Bertempat",
+    "wrong": ["Pergi", "Datang", "Lewat"]
+  },
+  {
+    "q": "Apa arti dari kata '来' (lái)?",
+    "a": "Datang",
+    "wrong": ["Pergi", "Pulang", "Lari"]
+  },
+  {
+    "q": "Apa arti dari kata '去' (qù)?",
+    "a": "Pergi",
+    "wrong": ["Datang", "Tinggal", "Duduk"]
+  },
+  {
+    "q": "Apa arti dari kata '回' (huí)?",
+    "a": "Kembali / Pulang",
+    "wrong": ["Pergi", "Datang", "Masuk"]
+  },
+  {
+    "q": "Apa arti dari kata '开始' (kāishi)?",
+    "a": "Mulai",
+    "wrong": ["Selesai", "Berhenti", "Jeda"]
+  },
+  {
+    "q": "Apa arti dari kata '介绍' (jièshào)?",
+    "a": "Memperkenalkan",
+    "wrong": ["Menyembunyikan", "Menutup", "Melupakan"]
+  },
+  {
+    "q": "Apa arti dari kata '学习' (xuéxí)?",
+    "a": "Belajar",
+    "wrong": ["Mengajar", "Bermain", "Bekerja"]
+  },
+  {
+    "q": "Apa arti dari kata '见' (jiàn)?",
+    "a": "Bertemu",
+    "wrong": ["Berpisah", "Menghindar", "Pergi"]
+  },
+  {
+    "q": "Apa arti dari kata '知道' (zhīdào)?",
+    "a": "Mengetahui",
+    "wrong": ["Lupa", "Bingung", "Mencari"]
+  },
+  {
+    "q": "Apa arti dari kata '想' (xiǎng)?",
+    "a": "Ingin / Berpikir",
+    "wrong": ["Tidak mau", "Lupa", "Tidur"]
+  },
+  {
+    "q": "Apa arti dari kata '要' (yào)?",
+    "a": "Ingin / Harus",
+    "wrong": ["Tidak mau", "Menolak", "Memberi"]
+  },
+  {
+    "q": "Apa arti dari kata '能' (néng)?",
+    "a": "Dapat / Bisa",
+    "wrong": ["Tidak bisa", "Gagal", "Menolak"]
+  },
+  {
+    "q": "Apa arti dari kata '会' (huì)?",
+    "a": "Bisa / Mahir",
+    "wrong": ["Tidak bisa", "Lupa", "Belajar"]
+  },
+  {
+    "q": "Apa arti dari kata '给' (gěi)?",
+    "a": "Memberi",
+    "wrong": ["Menerima", "Mengambil", "Meminta"]
+  },
+  {
+    "q": "Apa arti dari kata '打' (dǎ)?",
+    "a": "Memukul / Bermain (bola)",
+    "wrong": ["Membelai", "Memeluk", "Menolak"]
+  },
+  {
+    "q": "Apa arti dari kata '走' (zǒu)?",
+    "a": "Berjalan / Pergi",
+    "wrong": ["Berdiri", "Duduk", "Tidur"]
+  },
+  {
+    "q": "Apa arti dari kata '跑' (pǎo)?",
+    "a": "Berlari",
+    "wrong": ["Berjalan", "Duduk", "Tidur"]
+  },
+  {
+    "q": "Apa arti dari kata '看见' (kànjian)?",
+    "a": "Melihat / Menemukan",
+    "wrong": ["Mendengar", "Kehilangan", "Mencari"]
+  },
+  {
+    "q": "Apa arti dari kata '问' (wèn)?",
+    "a": "Bertanya",
+    "wrong": ["Menjawab", "Diam", "Mendengar"]
+  },
+  {
+    "q": "Apa arti dari kata '回答' (huídá)?",
+    "a": "Menjawab",
+    "wrong": ["Bertanya", "Diam", "Menolak"]
+  },
+  {
+    "q": "Apa arti dari kata '听见' (tīngjiàn)?",
+    "a": "Mendengar",
+    "wrong": ["Melihat", "Membaca", "Mengabaikan"]
+  },
+  {
+    "q": "Apa arti dari kata '坐' (zuò)?",
+    "a": "Duduk",
+    "wrong": ["Berdiri", "Tidur", "Berjalan"]
+  },
+  {
+    "q": "Apa arti dari kata '站' (zhàn)?",
+    "a": "Berdiri",
+    "wrong": ["Duduk", "Tidur", "Berbaring"]
+  },
+  {
+    "q": "Apa arti dari kata '开' (kāi)?",
+    "a": "Membuka / Menyetir",
+    "wrong": ["Menutup", "Mengunci", "Berhenti"]
+  },
+  {
+    "q": "Apa arti dari kata '关' (guān)?",
+    "a": "Menutup",
+    "wrong": ["Membuka", "Menyalakan", "Memulai"]
+  },
+  {
+    "q": "Apa arti dari kata '飞' (fēi)?",
+    "a": "Terbang",
+    "wrong": ["Berjalan", "Berenang", "Merayap"]
+  },
+  {
+    "q": "Apa arti dari kata '游' (yóu)?",
+    "a": "Berenang",
+    "wrong": ["Terbang", "Berlari", "Berjalan"]
+  },
+  {
+    "q": "Apa arti dari kata '玩' (wán)?",
+    "a": "Bermain",
+    "wrong": ["Bekerja", "Belajar", "Tidur"]
+  },
+  {
+    "q": "Apa arti dari kata '找' (zhǎo)?",
+    "a": "Mencari",
+    "wrong": ["Menemukan", "Kehilangan", "Menyimpan"]
+  },
+  {
+    "q": "Apa arti dari kata '等' (děng)?",
+    "a": "Menunggu",
+    "wrong": ["Pergi", "Berjalan", "Lari"]
+  },
+  {
+    "q": "Apa arti dari kata '用' (yòng)?",
+    "a": "Menggunakan",
+    "wrong": ["Membuang", "Menyimpan", "Merusak"]
+  },
+  {
+    "q": "Apa arti dari kata '好好' (hǎohǎo)?",
+    "a": "Baik-baik",
+    "wrong": ["Buruk", "Kasar", "Lambat"]
+  },
+  {
+    "q": "Apa arti dari kata '帮助' (bāngzhù)?",
+    "a": "Membantu",
+    "wrong": ["Mengganggu", "Menghindari", "Merusak"]
+  },
+  {
+    "q": "Apa arti dari kata '变' (biàn)?",
+    "a": "Berubah",
+    "wrong": ["Tetap", "Diam", "Diam saja"]
+  },
+  {
+    "q": "Apa arti dari kata '动' (dòng)?",
+    "a": "Bergerak",
+    "wrong": ["Diam", "Berhenti", "Duduk"]
+  },
+  {
+    "q": "Apa arti dari kata '投' (tóu)?",
+    "a": "Melempar",
+    "wrong": ["Menangkap", "Memegang", "Membawa"]
+  },
+  {
+    "q": "Apa arti dari kata '办' (bàn)?",
+    "a": "Mengurus / Melakukan",
+    "wrong": ["Membiarkan", "Merusak", "Menolak"]
+  },
+  {
+    "q": "Canvas or not - 划",
+    "q": "Apa arti dari kata '划' (huá)?",
+    "a": "Mendayung",
+    "wrong": ["Berenang", "Terbang", "Menyelam"]
+  },
+  {
+    "q": "Apa arti dari kata '出' (chū)?",
+    "a": "Keluar",
+    "wrong": ["Masuk", "Tinggal", "Diam"]
+  },
+  {
+    "q": "Apa arti dari kata '入' (rù)?",
+    "a": "Masuk",
+    "wrong": ["Keluar", "Pergi", "Pulang"]
+  },
+  {
+    "q": "Apa arti dari kata '讲' (jiǎng)?",
+    "a": "Berbicara / Menceritakan",
+    "wrong": ["Diam", "Mendengar", "Menulis"]
+  },
+  {
+    "q": "Apa arti dari kata '听' (tīng)?",
+    "a": "Mendengarkan",
+    "wrong": ["Melihat", "Berbicara", "Membaca"]
+  },
+  {
+    "q": "Apa arti dari kata '准' (zhǔn)?",
+    "a": "Mengizinkan",
+    "wrong": ["Melarang", "Menolak", "Mencegah"]
+  },
+  {
+    "q": "Apa arti dari kata '保' (bǎo)?",
+    "a": "Menjaga / Melindungi",
+    "wrong": ["Merusak", "Menghancurkan", "Membiarkan"]
+  },
+  {
+    "q": "Apa arti dari kata '生' (shēng)?",
+    "a": "Lahir / Hidup",
+    "wrong": ["Mati", "Tidur", "Diam"]
+  },
+  {
+    "q": "Apa arti dari kata '死' (sǐ)?",
+    "a": "Mati",
+    "wrong": ["Hidup", "Lahir", "Tumbuh"]
+  },
+  {
+    "q": "Apa arti dari kata '从' (cóng)?",
+    "a": "Dari",
+    "wrong": ["Ke", "Di", "Pada"]
+  },
+  {
+    "q": "Apa arti dari kata '到' (dào)?",
+    "a": "Tiba / Sampai",
+    "wrong": ["Pergi", "Berangkat", "Pulang"]
+  },
+  {
+    "q": "Apa arti dari kata '过' (guò)?",
+    "a": "Melewati / Merayakan",
+    "wrong": ["Berhenti", "Diam", "Tinggal"]
+  },
+  {
+    "q": "Apa arti dari kata '在' (zài)?",
+    "a": "Berada",
+    "wrong": ["Pergi", "Hilang", "Datang"]
+  },
+  {
+    "q": "Apa arti dari kata '使' (shǐ)?",
+    "a": "Membuat / Menyebabkan",
+    "wrong": ["Mencegah", "Menahan", "Membiarkan"]
+  },
+  {
+    "q": "Apa arti dari kata '完' (wán)?",
+    "a": "Selesai / Habis",
+    "wrong": ["Mulai", "Lanjut", "Belum"]
+  }
+]

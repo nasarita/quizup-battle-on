@@ -1,0 +1,17 @@
+[
+  {
+    "q": "Peristiwa mundurnya Presiden Soeharto yang menandai dimulainya era Reformasi terjadi pada tahun?",
+    "a": "1998",
+    "wrong": ["1966", "2004", "1997"]
+  },
+  {
+    "q": "Siapakah wakil presiden yang kemudian dilantik menjadi presiden menggantikan Soeharto pada Mei 1998?",
+    "a": "B.J. Habibie",
+    "wrong": ["Abdurrahman Wahid", "Megawati Soekarnoputri", "Susilo Bambang Yudhoyono"]
+  },
+  {
+    "q": "Salah satu agenda utama awal era Reformasi untuk mencegah kekuasaan absolut adalah melakukan...",
+    "a": "Amandemen UUD 1945 dan pembatasan masa jabatan presiden",
+    "wrong": ["Menghapuskan sistem pemilu", "Membubarkan DPR", "Menyatukan TNI dan Polri kembali"]
+  }
+]

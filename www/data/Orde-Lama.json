@@ -1,0 +1,17 @@
+[
+  {
+    "q": "Konsep politik yang menyatukan unsur Nasionalis, Agama, dan Komunis pada masa Orde Lama dikenal dengan istilah?",
+    "a": "Nasakom",
+    "wrong": ["Pancasila", "Trilogi Pembangunan", "Dwi Fungsi"]
+  },
+  {
+    "q": "Dekrit Presiden yang membubarkan Konstituante dan kembali ke UUD 1945 dikeluarkan pada tanggal?",
+    "a": "5 Juli 1959",
+    "wrong": ["17 Agustus 1945", "1 Juni 1945", "11 Maret 1966"]
+  },
+  {
+    "q": "Pemilihan Umum (Pemilu) pertama di Indonesia diselenggarakan pada masa Orde Lama pada tahun?",
+    "a": "1955",
+    "wrong": ["1971", "1999", "1945"]
+  }
+]

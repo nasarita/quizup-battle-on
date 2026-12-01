@@ -1,0 +1,52 @@
+[
+  {
+    "q": "Perang Dunia II secara resmi berakhir pada tahun berapa?",
+    "a": "1945",
+    "wrong": ["1939", "1918", "1950"]
+  },
+  {
+    "q": "Siapakah penjelajah yang memimpin ekspedisi pertama berhasil mengelilingi dunia?",
+    "a": "Ferdinand Magellan",
+    "wrong": ["Christopher Columbus", "Vasco da Gama", "James Cook"]
+  },
+  {
+    "q": "Tembok Besar Tiongkok awalnya dibangun terutama untuk tujuan apa?",
+    "a": "Pertahanan dari serangan bangsa nomad utara",
+    "wrong": ["Jalur perdagangan sutra", "Pembatas wilayah kekaisaran", "Bendungan pengendali banjir"]
+  },
+  {
+    "q": "Revolusi Industri pertama kali dimulai di negara mana pada abad ke-18?",
+    "a": "Britania Raya",
+    "wrong": ["Amerika Serikat", "Prancis", "Jerman"]
+  },
+  {
+    "q": "Siapakah tokoh yang memproklamirkan kemerdekaan Republik Indonesia bersama Mohammad Hatta?",
+    "a": "Soekarno",
+    "wrong": ["Sutan Sjahrir", "Tan Malaka", "Ki Hajar Dewantara"]
+  },
+  {
+    "q": "Kerajaan maritim bercorak Hindu-Buddha terbesar di Nusantara yang berpusat di Jawa Timur adalah?",
+    "a": "Majapahit",
+    "wrong": ["Sriwijaya", "Tarumanegara", "Mataram Kuno"]
+  },
+  {
+    "q": "Peristiwa penjatuhan bom atom di kota Hiroshima dan Nagasaki terjadi pada bulan apa di tahun 1945?",
+    "a": "Agustus",
+    "wrong": ["Mei", "Oktober", "Desember"]
+  },
+  {
+    "q": "Perjanjian yang mengakhiri Perang Dunia I dan ditandatangani di Prancis adalah?",
+    "a": "Perjanjian Versailles",
+    "wrong": ["Perjanjian Tordesillas", "Perjanjian Linggarjati", "Perjanjian Renville"]
+  },
+  {
+    "q": "Peradaban kuno yang terkenal dengan pembangunan piramida di tepi Sungai Nil adalah?",
+    "a": "Mesir Kuno",
+    "wrong": ["Mesopotamia", "Yunani Kuno", "Inca"]
+  },
+  {
+    "q": "Deklarasi Kemerdekaan Amerika Serikat disahkan pada tahun berapa?",
+    "a": "1776",
+    "wrong": ["1789", "1812", "1650"]
+  }
+]

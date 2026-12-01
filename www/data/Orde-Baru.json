@@ -1,0 +1,153 @@
+[
+  {
+    "q": "Apa kepanjangan dari Supersemar yang menjadi tonggak awal lahirnya Orde Baru?",
+    "a": "Surat Perintah Sebelas Maret",
+    "wrong": ["Surat Perintah Pengamanan Masyarakat", "Surat Pengalihan Mandat Rakyat", "Surat Keputusan Menteri Utama"]
+  },
+  {
+    "q": "Pada tanggal berapa Surat Perintah Sebelas Maret (Supersemar) dikeluarkan?",
+    "a": "11 Maret 1966",
+    "wrong": ["11 Maret 1965", "11 Maret 1967", "1 Oktober 1965"]
+  },
+  {
+    "q": "Siapa jenderal TNI yang menerima mandat Supersemar dari Presiden Soekarno?",
+    "a": "Soeharto",
+    "wrong": ["Nasution", "Ahmad Yani", "Soedirman"]
+  },
+  {
+    "q": "Sidang istimewa MPRS pada tahun 1968 secara resmi mengangkat Soeharto sebagai presiden ke berapa?",
+    "a": "Kedua",
+    "v": "Kedua",
+    "wrong": ["Pertama", "Ketiga", "Keempat"]
+  },
+  {
+    "q": "Apa nama doktrin politik luar negeri Indonesia yang kembali dipulihkan dan diterapkan secara aktif pada awal Orde Baru?",
+    "a": "Bebas aktif",
+    "wrong": ["Non-blok radikal", "Poros Jakarta-Peking", "Nasakom"]
+  },
+  {
+    "q": "Organisasi massa atau wadah tunggal pegawai negeri sipil (PNS) yang dibentuk pada masa Orde Baru untuk menggalang dukungan politik adalah?",
+    "a": "Korpri",
+    "wrong": ["Soksi", "Knpi", "Apri"]
+  },
+  {
+    "q": "Tiga kekuatan sosial politik (fusi partai) yang diizinkan ikut serta dalam Pemilu sejak tahun 1973 terdiri dari Golkar, PPP, dan partai apa?",
+    "a": "PDI",
+    "wrong": ["PSI", "PNI", "Masyumi"]
+  },
+  {
+    "q": "Apa kepanjangan dari Golkar yang selalu memenangkan pemilihan umum secara mutlak selama era Orde Baru?",
+    "a": "Golongan Karya",
+    "wrong": ["Golongan Karyawan", "Gabungan Karya Republik", "Gerakan Perjuangan Rakyat"]
+  },
+  {
+    "q": "Sebutkan asas tunggal yang wajib diadopsi oleh semua partai politik dan organisasi kemasyarakatan mulai tahun 1985.",
+    "a": "Pancasila",
+    "wrong": ["Undang-Undang Dasar 1945", "Bhinneka Tunggal Ika", "Demokrasi Pancasila"]
+  },
+  {
+    "q": "Apa nama fraksi di DPR/MPR yang tidak dipilih melalui pemilu dan diisi langsung oleh unsur TNI dan Polri?",
+    "a": "Fraksi ABRI",
+    "wrong": ["Fraksi Karya Pembangunan", "Fraksi Utusan Golongan", "Fraksi Pemerintah"]
+  },
+  {
+    "q": "Program jangka panjang pembangunan ekonomi Orde Baru dibagi menjadi beberapa tahapan rencana pembangunan lima tahun yang dikenal dengan istilah apa?",
+    "a": "Repelita",
+    "wrong": ["Pelita", "Rencana Lima Tahun", "Pembangunan Jangka Panjang"]
+  },
+  {
+    "q": "Pada masa Orde Baru, Indonesia pernah sukses meraih swasembada pangan beras pada tahun berapa?",
+    "a": "1984",
+    "wrong": ["1978", "1990", "1980"]
+  },
+  {
+    "q": "Lembaga internasional apa yang memimpin konsorsium bantuan keuangan untuk Indonesia demi mendukung pembangunan Orde Baru?",
+    "a": "IGGI",
+    "wrong": ["IMF", "Bank Dunia", "ADB"]
+  },
+  {
+    "q": "Sebutkan undang-undang penanaman modal asing pertama yang dikeluarkan pada tahun 1967 untuk menarik investor.",
+    "a": "UU No. 1 Tahun 1967",
+    "wrong": ["UU No. 5 Tahun 1974", "UU No. 25 Tahun 1997", "UU No. 11 Tahun 1969"]
+  },
+  {
+    "q": "Apa nama program transmigrasi besar-besaran yang digalakkan pemerintah Orde Baru untuk pemerataan penduduk?",
+    "a": "Transmigrasi",
+    "wrong": ["Urbanisasi", "Resettlement", "Migrasi Nasional"]
+  },
+  {
+    "q": "Program wajib belajar pendidikan dasar 6 tahun dicanangkan pemerintah Orde Baru melalui Instruksi Presiden (Inpres) pada tahun berapa?",
+    "a": "1984",
+    "wrong": ["1974", "1994", "1979"]
+  },
+  {
+    "q": "Apa nama program keluarga berencana nasional yang sukses menekan angka pertumbuhan penduduk di bawah koordinasi BKKBN?",
+    "a": "Keluarga Berencana",
+    "wrong": ["Dua Anak Cukup", "Keluarga Sejahtera", "Kependudukan Nasional"]
+  },
+  {
+    "q": "Pedoman Penghayatan dan Pengamalan Pancasila yang wajib diajarkan melalui penataran bagi pegawai dan pelajar dikenal dengan singkatan apa?",
+    "a": "P4",
+    "wrong": ["P3", "P5", "BP7"]
+  },
+  {
+    "q": "Istilah apa yang digunakan untuk menyebut kebijakan pembatasan ekspresi etnis Tionghoa seperti pelarangan aksara Mandarin di ruang publik?",
+    "a": "Asimilasi",
+    "wrong": ["Integrasi", "Akulturasi", "Segresi"]
+  },
+  {
+    "q": "Apa nama komando operasional pemulihan keamanan dan ketertiban yang memegang kekuasaan keamanan luar biasa di masa Orde Baru?",
+    "a": "Kopkamtib",
+    "wrong": ["Kostrad", "Kopassus", "Kodam Jaya"]
+  },
+  {
+    "q": "Doktrin sosial-politik militer yang memberikan peran ganda kepada TNI sebagai kekuatan pertahanan sekaligus kekuatan sosial politik disebut apa?",
+    "a": "Dwi Fungsi ABRI",
+    "wrong": ["Militerisme Aktif", "Pertahanan Total", "Catur Dharma"]
+  },
+  {
+    "q": "Peristiwa kerusuhan massal anti-etnis Tionghoa yang terjadi pada bulan Januari 1974 dikenal dengan peristiwa apa?",
+    "a": "Malari",
+    "wrong": ["Trisakti", "Bandung Lautan Api", "G 30 S"]
+  },
+  {
+    "q": "Operasi militer integrasi Timor Timur ke wilayah Indonesia resmi dimulai pada tahun berapa?",
+    "a": "1975",
+    "wrong": ["1976", "1974", "1978"]
+  },
+  {
+    "q": "Siapa menteri penerangan yang memegang kendali ketat terhadap perizinan media massa dan pencabutan SIUPP di era Orde Baru?",
+    "a": "Harmoko",
+    "wrong": ["Ali Murtopo", "Sudharmono", "Moerdiono"]
+  },
+  {
+    "q": "Majalah berita mingguan apa yang dibredel pada tahun 1994 karena memberitakan pembelian kapal perang bekas Jerman Timur?",
+    "a": "Tempo",
+    "wrong": ["Editor", "Detik", "Kompas"]
+  },
+  {
+    "q": "Krisis keuangan global yang melanda Asia dan berdampak parah pada perekonomian Indonesia menjelang runtuhnya Orde Baru terjadi mulai tahun?",
+    "a": "1997",
+    "wrong": ["1995", "1998", "1996"]
+  },
+  {
+    "q": "Tragedi penembakan mahasiswa Universitas Trisakti yang tewas dalam aksi demonstrasi terjadi pada tanggal?",
+    "a": "12 Mei 1998",
+    "wrong": ["21 Mei 1998", "14 Mei 1998", "19 Mei 1998"]
+  },
+  {
+    "q": "Siapa ketua DPR/MPR yang pada Mei 1998 secara terbuka meminta Presiden Soeharto untuk mengundurkan diri?",
+    "a": "Harmoko",
+    "wrong": ["Akbar Tandjung", "Amien Rais", "Try Sutrisno"]
+  },
+  {
+    "q": "Peristiwa mundurnya Presiden Soeharto yang menandai dimulainya era Reformasi terjadi pada tahun?",
+    "a": "1998",
+    "wrong": ["1966", "2004", "1997"]
+  },
+  {
+    "q": "Siapa wakil presiden yang langsung dilantik menggantikan Soeharto setelah pengunduran dirinya pada tahun 1998?",
+    "a": "B. J. Habibie",
+    "wrong": ["Abdurrahman Wahid", "Megawati Soekarnoputri", "Try Sutrisno"]
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "categories": [
+    {
+      "id": "matematika",
+      "name": "Matematika",
+      "icon": "fa-calculator",
+      "color": "from-red-500 to-orange-500",
+      "subtopics": [
+        { "id": "mat-dasar", "name": "Aljabar Dasar" },
+        { "id": "mat-lanjut", "name": "Kalkulus & Turunan" }
+      ]
+    },
+    {
+      "id": "biologi",
+      "name": "Biologi",
+      "icon": "fa-leaf",
+      "color": "from-emerald-400 to-green-600",
+      "subtopics": [
+        { "id": "bio-sel", "name": "Biologi Sel" },
+        { "id": "bio-genetika", "name": "Genetika & DNA" }
+      ]
+    },
+    {
+      "id": "kimia",
+      "name": "Kimia",
+      "icon": "fa-flask",
+      "color": "from-purple-500 to-fuchsia-600",
+      "subtopics": [
+        { "id": "kim-unsur", "name": "Tabel Periodik" },
+        { "id": "kim-reaksi", "name": "Reaksi Kimia" }
+      ]
+    },
+    {
+      "id": "ekonomi",
+      "name": "Ekonomi",
+      "icon": "fa-chart-line",
+      "color": "from-teal-500 to-cyan-700",
+      "subtopics": [
+        { "id": "eko-makro", "name": "Makroekonomi" },
+        { "id": "eko-pasar", "name": "Pasar & Inflasi" }
+      ]
+    },
+    {
+      "id": "pop-culture",
+      "name": "Pop-Culture",
+      "icon": "fa-fire",
+      "color": "from-pink-500 to-rose-600",
+      "subtopics": [
+        { "id": "pop-film", "name": "Film & Series" },
+        { "id": "pop-musik", "name": "Musik & Artis" }
+      ]
+    }
+  ]
+}

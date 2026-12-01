@@ -1,0 +1,302 @@
+[
+  {
+    "q": "Apa arti dari kanji '日' (nichi / hi)?",
+    "a": "Matahari / Hari",
+    "wrong": ["Bulan", "Air", "Pohon"]
+  },
+  {
+    "q": "Kanji '水' dibaca sebagai 'mizu'. Apa artinya?",
+    "a": "Air",
+    "wrong": ["Api", "Tanah", "Emas"]
+  },
+  {
+    "q": "Manakah kanji yang berarti 'Pohon' atau 'Kayu'?",
+    "a": "木",
+    "wrong": ["本", "大", "犬"]
+  },
+  {
+    "q": "Bagaimana cara membaca kanji '山' yang berarti gunung?",
+    "a": "Yama",
+    "wrong": ["Kawa", "Sora", "Umi"]
+  },
+  {
+    "q": "Apa arti dari kanji '食' dalam kata '食べる' (taberu)?",
+    "a": "Makan",
+    "wrong": ["Minum", "Tidur", "Melihat"]
+  },
+  {
+    "q": "Kanji '語' dalam kata '日本語' (Nihongo) memiliki arti?",
+    "a": "Bahasa / Kata",
+    "wrong": ["Negara", "Orang", "Buku"]
+  },
+  {
+    "q": "Cara baca Onyomi dari kanji '学' (belajar) seperti dalam kata '学校' (Gakkou) adalah?",
+    "a": "Gaku",
+    "wrong": ["Kou", "Sei", "Sen"]
+  },
+  {
+    "q": "Kanji '休' dalam '休む' (yasumu) berarti?",
+    "a": "Istirahat",
+    "wrong": ["Bekerja", "Berlari", "Berjalan"]
+  },
+  {
+    "q": "Manakah kanji yang memiliki arti 'Keluarga' (Kazoku)?",
+    "a": "家族",
+    "wrong": ["家旅行", "家病院", "家友達"]
+  },
+  {
+    "q": "Apa arti dari kanji '旅' dalam kata '旅行' (Ryokou)?",
+    "a": "Perjalanan",
+    "wrong": ["Pekerjaan", "Pelajaran", "Pertandingan"]
+  },
+  {
+    "q": "Bagaimana cara membaca kanji '春' yang berarti musim semi?",
+    "a": "Haru",
+    "wrong": ["Natsu", "Aki", "Fuyu"]
+  },
+  {
+    "q": "Kanji '運' dalam kata '運動' (Undou) memiliki arti dasar?",
+    "a": "Membawa / Nasib",
+    "wrong": ["Berhenti", "Mendorong", "Menarik"]
+  },
+  {
+    "q": "Kata '病院' (Byouin) menggunakan dua kanji. Apa artinya?",
+    "a": "Rumah Sakit",
+    "wrong": ["Sekolah", "Stasiun", "Bandara"]
+  },
+  {
+    "q": "Kanji '痛' dalam kata '痛い' (Itai) berarti?",
+    "a": "Sakit",
+    "wrong": ["Lelah", "Sedih", "Senang"]
+  },
+  {
+    "q": "Apa arti dari kanji '経' dalam kata '経済' (Keizai - Ekonomi)?",
+    "a": "Melewati / Mengelola",
+    "wrong": ["Uang", "Hukum", "Masyarakat"]
+  },
+  {
+    "q": "Bagaimana cara membaca kanji '経験' yang berarti pengalaman?",
+    "a": "Keiken",
+    "wrong": ["Jikken", "Keisatsu", "Ketsuron"]
+  },
+  {
+    "q": "Manakah dari berikut ini yang merupakan kanji untuk 'Rumit' atau 'Kompleks' (Fukuzatsu)?",
+    "a": "複雑",
+    "wrong": ["簡単", "種類", "困難"]
+  },
+  {
+    "q": "Kanji '関' dalam '関係' (Kankei - Hubungan) memiliki arti dasar?",
+    "a": "Kaitan / Gerbang penghubung",
+    "wrong": ["Putus", "Perasaan", "Pikiran"]
+  },
+  {
+    "q": "Apa arti kanji '確' dalam kata '確認' (Kakunin)?",
+    "a": "Pasti / Nyata",
+    "wrong": ["Ragu", "Salah", "Cepat"]
+  },
+  {
+    "q": "Bagaimana cara membaca kanji '種類' yang berarti jenis atau macam?",
+    "a": "Shurui",
+    "wrong": ["Shoukai", "Shujin", "Shukudai"]
+  },
+  {
+    "q": "Kata '傾向' dibaca sebagai 'Keikou'. Apa arti dari kata ini (JLPT N2)?",
+    "a": "Kecenderungan / Tren",
+    "wrong": ["Keputusan", "Kemungkinan", "Kerugian"]
+  },
+  {
+    "q": "Kanji '豊' dalam kata '豊富' (Houfu) berarti?",
+    "a": "Kaya / Berlimpah",
+    "wrong": ["Miskin", "Sedikit", "Kosong"]
+  },
+  {
+    "q": "Manakah kanji yang berarti 'Pengaruh' (Eikyou)?",
+    "a": "影響",
+    "wrong": ["環境", "状況", "結果"]
+  },
+  {
+    "q": "Apa arti dari kanji '評' dalam kata '評価' (Hyouka - Penilaian)?",
+    "a": "Kritik / Evaluasi",
+    "wrong": ["Harga", "Batas", "Aturan"]
+  },
+  {
+    "q": "Kanji '責' dalam kata '責任' (Sekinin) memiliki arti dasar?",
+    "a": "Tanggung jawab / Menyalahkan",
+    "wrong": ["Menyelamatkan", "Membantu", "Meninggalkan"]
+  },
+  {
+    "q": "Bagaimana cara membaca kanji '迷' dalam '迷う' yang berarti bingung atau tersesat?",
+    "a": "Mayo(u)",
+    "wrong": ["Sato(u)", "Omo(u)", "Kanga(eru)"]
+  },
+  {
+    "q": "Kata '逆' (Gyaku) berarti?",
+    "a": "Kebalikan / Berlawanan",
+    "wrong": ["Sama", "Maju", "Lurus"]
+  },
+  {
+    "q": "Kanji '普' dalam kata '普通' (Futsuu) berarti?",
+    "a": "Umum / Biasa",
+    "wrong": ["Langka", "Spesial", "Rahasia"]
+  },
+  {
+    "q": "Apa arti dari kanji '幸' dalam '幸せ' (Shiawase)?",
+    "a": "Kebahagiaan",
+    "wrong": ["Kesedihan", "Kemarahan", "Ketakutan"]
+  },
+  {
+    "q": "Kanji '拡' dalam kata '拡大' (Kakudai - Perluasan) berarti?",
+    "a": "Memperluas / Melebarkan",
+    "wrong": ["Menyusut", "Mengurangi", "Membagi"]
+  },
+  {
+"q": "Apa arti dari kanji '曜' dalam kata '曜日' (Youbi)?",
+"a": "Hari dalam seminggu",
+"wrong": ["Bulan", "Tahun", "Jam"]
+},
+{
+"q": "Kanji '借' dalam '借りる' (Kariru) memiliki arti?",
+"a": "Meminjam",
+"wrong": ["Mengembalikan", "Membeli", "Menjual"]
+},
+{
+"q": "Kata '貸す' (Kasu) menggunakan kanji '貸'. Apa artinya?",
+"a": "Meminjamkan",
+"wrong": ["Menyimpan", "Membuang", "Mencari"]
+},
+{
+"q": "Bagaimana cara membaca kanji '疲' dalam '疲れる' (lelah)?",
+"a": "Tsuka(reru)",
+"wrong": ["Hata(raku)", "Oko(ru)", "Nemu(ru)"]
+},
+{
+"q": "Apa arti kanji '宿' dalam kata '宿題' (Shukudai) atau '宿泊' (Shukuhaku)?",
+"a": "Menginap / Penginapan",
+"wrong": ["Pergi", "Pulang", "Bermain"]
+},
+{
+"q": "Kanji '題' (Dai) seperti dalam kata '問題' (Mondai) berarti?",
+"a": "Topik / Masalah",
+"wrong": ["Solusi", "Alasan", "Waktu"]
+},
+{
+"q": "Kanji '験' dalam kata '試験' (Shiken) berarti?",
+"a": "Ujian / Pengujian",
+"wrong": ["Pelajaran", "Latihan", "Tugas"]
+},
+{
+"q": "Apa arti dari kanji '薬' (Kusuri)?",
+"a": "Obat",
+"wrong": ["Rumput", "Teh", "Bunga"]
+},
+{
+"q": "Bagaimana cara membaca kanji '働' dalam '働く' (bekerja)?",
+"a": "Hatara(ku)",
+"wrong": ["Ugo(ku)", "Aru(ku)", "Hashi(ru)"]
+},
+{
+"q": "Kanji '答' dalam '答える' (Kotaeru) memiliki arti?",
+"a": "Menjawab",
+"wrong": ["Bertanya", "Mendengar", "Berbicara"]
+},
+{
+"q": "Kanji '勉' dalam kata '勉強' (Benkyou) berarti?",
+"a": "Berusaha keras",
+"wrong": ["Membaca", "Menulis", "Menghafal"]
+},
+{
+"q": "Apa arti kanji '強' (Tsuyoi)?",
+"a": "Kuat",
+"wrong": ["Lemah", "Cepat", "Lambat"]
+},
+{
+"q": "Bagaimana cara membaca kanji '待' dalam '待つ' (menunggu)?",
+"a": "Ma(tsu)",
+"wrong": ["Mo(tsu)", "Ka(tsu)", "Ta(tsu)"]
+},
+{
+"q": "Kanji '達' dalam '友達' (Tomodachi) atau '配達' (Haitatsu) berarti?",
+"a": "Mencapai / Plural (Banyak)",
+"wrong": ["Sendiri", "Bersama", "Teman"]
+},
+{
+"q": "Apa arti dari kanji '決' dalam '決める' (Kimeru)?",
+"a": "Memutuskan",
+"wrong": ["Memilih", "Mencari", "Mengingat"]
+},
+{
+"q": "Kanji '結' dalam '結婚' (Kekkon - Pernikahan) memiliki arti dasar?",
+"a": "Mengikat / Menyambung",
+"wrong": ["Berpisah", "Mencintai", "Berjanji"]
+},
+{
+"q": "Bagaimana cara membaca kanji '婚' dalam '結婚' (pernikahan)?",
+"a": "Kon",
+"wrong": ["Ren", "Ai", "Kyo"]
+},
+{
+"q": "Apa arti kanji '悲' dalam '悲しい' (Kanashii)?",
+"a": "Sedih",
+"wrong": ["Bahagia", "Marah", "Takut"]
+},
+{
+"q": "Kanji '怒' dalam '怒る' (Okoru) berarti?",
+"a": "Marah",
+"wrong": ["Menangis", "Tertawa", "Tersenyum"]
+},
+{
+"q": "Bagaimana cara membaca kanji '喜' dalam '喜ぶ' (gembira/senang)?",
+"a": "Yoroko(bu)",
+"wrong": ["Aso(bu)", "Mana(bu)", "Era(bu)"]
+},
+{
+"q": "Kanji '覚' dalam '覚える' (Oboeru) berarti?",
+"a": "Mengingat / Sadar",
+"wrong": ["Melupakan", "Membayangkan", "Merasakan"]
+},
+{
+"q": "Apa arti dari kanji '忘' dalam '忘れる' (Wasureru)?",
+"a": "Lupa",
+"wrong": ["Ingat", "Tahu", "Paham"]
+},
+{
+"q": "Kanji '残' dalam '残る' (Nokoru) atau '残念' (Zannen) berarti?",
+"a": "Tersisa / Tertinggal",
+"wrong": ["Hilang", "Mulai", "Selesai"]
+},
+{
+"q": "Apa arti kanji '念' dalam kata '残念' (Zannen - Kecewa/Sayang sekali)?",
+"a": "Pikiran / Perasaan",
+"wrong": ["Keadaan", "Waktu", "Tindakan"]
+},
+{
+"q": "Bagaimana cara membaca kanji '泣' dalam '泣く' (menangis)?",
+"a": "Na(ku)",
+"wrong": ["Wa(rau)", "Oko(ru)", "Hae(ru)"]
+},
+{
+"q": "Kanji '笑' dalam '笑う' (Warau) berarti?",
+"a": "Tertawa / Tersenyum",
+"wrong": ["Menangis", "Bercanda", "Berteriak"]
+},
+{
+"q": "Apa arti dari kanji '頼' dalam '頼む' (Tanomu)?",
+"a": "Meminta / Mengandalkan",
+"wrong": ["Menolak", "Menerima", "Membantu"]
+},
+{
+"q": "Kanji '慣' dalam '慣れる' (Nareru) atau '習慣' (Shuukan) berarti?",
+"a": "Terbiasa",
+"wrong": ["Terkejut", "Takut", "Berubah"]
+},
+{
+"q": "Bagaimana cara membaca kanji '呼' dalam '呼ぶ' (memanggil)?",
+"a": "Yo(bu)",
+"wrong": ["To(bu)", "Aso(bu)", "Sake(bu)"]
+},
+{
+"q": "Kanji '忙' dalam '忙しい' (Isogashii) berarti?",
+"a": "Sibuk",
+"wrong": ["Senggang", "Lelah", "Malas"]
+}
+]
